@@ -2,6 +2,15 @@
 layout: default
 title: "Mācību programma 9.-10.klasei"
 permalink: /matf910/26_27/curriculum_9_10/
+
+docx_header: "Mācību programma 9.-10.klasei"
+docx_footer: "ĀVĢ 9.-10.klašu matemātikas fakultatīvs"
+docx_font: "Calibri"
+docx_fontsize: 10
+docx_heading_font: "Calibri Light"
+docx_heading_color: "2F5496"
+docx_heading1_size: 14
+geometry: "a4paper, top=2.54cm, bottom=2.54cm, left=2.54cm, right=2.54cm"
 ---
 # Mācību programma 9.-10.klasei
 
@@ -23,36 +32,20 @@ Tematu saraksts paliek nemainīgs; uzdevumu bāzi atjauno katru mācību gadu.
 
 Lai ĀVĢ audzēkņi varētu jēgpilni piedalīties matemātikas olimpiādēs,
 ir jāapgūst dažādas skolas pamatkursā neiekļautas zināšanas.
-Sk. [Matemātikas olimpiāžu programma](https://www.nms.lu.lv/fileadmin/user_upload/lu_portal/projekti/nms.lu.lv/Dazadi/_matematikas_olimpiazu_programma_2022.pdf) - sk. arī norādi
-[NMS: Valsts olimpiādes](https://www.nms.lu.lv/olimpiades/valsts-olimpiade/)
-Lai precizētu 9.-10.kl. mācīto materiālu, tiek izmantoti VIAA mājas lapā publicētie
+Sk. [Matemātikas olimpiāžu programma](https://www.nms.lu.lv/fileadmin/user_upload/lu_portal/projekti/nms.lu.lv/Dazadi/_matematikas_olimpiazu_programma_2022.pdf). 
+Izmantoti arī VIAA mājas lapā publicētie
 matemātikas programmu paraugi (gan Skola2030, gan jaunākā 2026.g. programma) -
-sal. [https://mape.gov.lv/page/programms](https://mape.gov.lv/page/programms) - un
-šī projekta [Olimpiāžu satura standarts]({{ '/common_olympiad_program/olimpiazu_standarts/' | relative_url }}),
-kurā 9.-10. klases prasības aprakstītas atsevišķā slejā.
-
-Fakultatīva nodarbības notiek reizi nedēļā 90 minūtes pēc mācību stundām;
-mācību gadā ir 30 nodarbību nedēļas (13 rudens un 17 pavasara semestrī; maijā
-nodarbības nenotiek, jo skolēni gatavojas noslēguma pārbaudes darbiem).
-Nodarbībās vienlaikus piedalās 9. un 10. klases skolēni - parasti 4-6 dalībnieki,
-tātad mazāka grupa nekā 7.-8. klašu pulciņā.
+sal. [https://mape.gov.lv/page/programms](https://mape.gov.lv/page/programms). 
+Fakultatīva nodarbības notiek reizi nedēļā pēc mācību stundām (divas 40 minūšu nodarbības katru nedēļu). 
+Nodarbībās vienlaikus piedalās 9. un 10. klases skolēni.
 
 Atšķirībā no 7.-8. klašu pulciņa **šai programmai nav A un B gadu rotācijas.**
 Starp 9. klasi (pamatskolas beigām) un 10. klasi pulciņa
 sastāvs ievērojami nomainās - devītie aiziet, bet desmitajā klasē ienāk
-audzēkņi no citām skolām. Tāpēc tematus atkārto ik gadu,
-un mainās tikai uzdevumu bāze. Ja kāds dalībnieks apmeklē fakultatīvu
-divus gadus pēc kārtas, viņš tos pašus tematus redz ar citiem uzdevumiem un
-augstākā grūtības pakāpē (9. klases uzdevumu vietā - 10. klases un valsts
-olimpiādes uzdevumi).
+audzēkņi no citām skolām. Tāpēc tematus atkārto ik gadu. 
+Ja kāds dalībnieks apmeklē fakultatīvu
+divus gadus pēc kārtas, viņš tos pašus tematus redz ar citiem uzdevumiem.
 
-Gada ritmu iezīmē pieci sacensību punkti: skolas olimpiāde septembra beigās,
-atklātā olimpiāde (AMO) novembra vidū, novada olimpiādes 2. kārta 9.-12. klasēm
-februārī, "Latvijas kauss" un "Ķengurs bez robežām" ziemas otrajā pusē, un
-valsts olimpiādes 3. kārta aprīlī. Sk. arī
-[informāciju vecākiem 9.-10.kl.]({{ '/matf78/26_27/for_parents_9_10/' | relative_url }}).
-
-![]({{ '/matf78/26_27/calendar.png' | relative_url }})
 
 ### Programmas mērķis
 
@@ -86,15 +79,6 @@ Mērķa sasniegšanai fakultatīvs risina šādus uzdevumus:
 6. Veidot cieņpilnu matemātiskās sarunas kultūru - klausīties, jautāt,
    iebilst pēc būtības.
 
-### Programmas struktūra
-
-* Fakultatīva mērķis, uzdevumi un mācību pieeja,
-* Mācību saturs (10 temati, vienādi visiem mācību gadiem),
-* Sasniegumu mērīšana un vērtēšana,
-* Mācību darba organizācija,
-* Programmas nodrošinājums un personāls,
-* Izmantotā literatūra un mācību līdzekļi.
-
 Sekmīgai šīs programmas uzsākšanai svarīgi, lai dalībniekam pamatskolā
 (7.-8. klasē) būtu bijusi iespēja:
 
@@ -113,141 +97,74 @@ Tas atbilst [Olimpiāžu satura standarta]({{ '/common_olympiad_program/olimpiaz
 atgūt dažu nedēļu laikā - tāpēc pulciņā uzņemam arī dalībniekus bez iepriekšējas
 olimpiāžu pieredzes.
 
-### Vispārīgs prasmju un ieradumu saraksts
+### Vispārīgu prasmju un ieradumu saraksts
 
-Visu kursa tematu apguvei būtiskas šādas caurviju prasmes:
+Fakultatīvam būtiskas šādas caurviju prasmes:
 
-1. Izmanto matemātikas jēdzienus un citus vārdus konsekventi un
-   atbilstoši to nozīmei vai definīcijām; ja jēdziens uzdevumā definēts no jauna
-   ("skaitli sauksim par *īpašu*, ja ..."), strādā tieši ar doto definīciju.
-2. Raksta pamatojumus atbilstoši jautājuma tipam (nezaudē punktus
-   optimizācijas uzdevumos, rakstot piemēru bez novērtējuma vai
-   novērtējumu bez piemēra, utml.).
-3. Atšķir nepieciešamu nosacījumu no pietiekama un zina, kurā virzienā
-   apgalvojums ir pierādīts. Pārveidojumu ķēdē seko līdzi tam, vai katrs solis
-   ir atgriezenisks; ja nav, pārbauda atrastos kandidātus.
-4. Labprāt komunicē par matemātiku. Saprot uzdevumu pamattekstu
-   (arī bez skolotāja skaidrojumiem). Var stāstīt savus risinājumus pie tāfeles
-   un var atrast nepilnības arī citu stāstītajos (izlaisti gadījumi,
-   nepamatoti soļi).
-5. Aiz katra apgūtā matemātikas temata saredz tā "nesošo modeli"
-   un tipiskos piemērus; cenšas biežāk saprast un retāk iekalt.
-6. Apgūst izplatītās matemātisko pamatojumu struktūras (*patterns*)
-   jeb pierādīšanas metodes - vidējās vērtības metodi un Dirihlē principu,
-   ekstremālo elementu, invarianta un monovarianta metodi, pierādījumus no
-   pretējā, matemātisko indukciju, uzdevumu interpretācijas (pārrakstīšanu
-   citos jēdzienos), papildkonstrukcijas ģeometrijā vai kombinatorikā.
-7. Olimpiādē racionāli sadala laiku starp uzdevumiem; sāk ar pieejamākajiem un
-   pagūst atrisināto korekti pierakstīt. Zina, ka daļēji atrisināts uzdevums ar
-   godīgi atzīmētu neizskatīto gadījumu mēdz dot vairāk punktu nekā
-   nepierakstīta ideja.
-8. Precīzi izmanto loģiskās struktūras - saikļus “un”, “vai”, "bet";
-   veic loģiskus secinājumus vienā virzienā vai abos virzienos, pamato
-   vispārīgus apgalvojumus un arī eksistences apgalvojumus, pareizi lieto
-   kvantorus, negācijas un De Morgana likumus.
-9. Izmanto matemātisko radošumu un patstāvīgi izraudzītus soļus - prot
-   risināt uzdevumus, kuru atrisināšanas algoritms nav zināms -
-   (Polya, 1957), (Zeitz, 2006).
-10. Mērķtiecīgi izvēlas risināšanas soļus. (Piemēram:
-    noskaidro doto un prasīto; izpēte - mazie gadījumi / zīmējums;
-    metodes vai "nesošā modeļa" izvēle; pieraksts; atskats / pārbaude, vai tml.)
-    Spēj pateikt, kāds ir plāns un kuru no soļiem šobrīd skatās.
-11. Izkopj savu intuīciju, iztēli, uzmanību. Dalībnieki attīsta spēju
-    nepadoties pārsteidzīgiem secinājumiem vai vienkāršojumiem, neiekrīt
-    "lamatās". Dalībnieki māk uz nesagrafētas tāfeles ar brīvu roku zīmēt
-    dažādas figūras - gan planimetrijā, gan risinot citu nozaru uzdevumus -
-    un zina, ka zīmējums ir hipotēzes avots, nevis pierādījums.
+1. Izmanto matemātikas jēdzienus atbilstoši to nozīmei. 
+2. Raksta pamatojumus atbilstoši jautājuma tipam (piemēram,
+   optimizācijas uzdevumos raksta gan piemēru ar novērtējumu, 
+   gan pamatojumu, ka novērtējumu nevar uzlabot.)
+3. Prot precīzi komunicēt: Saprot uzdevumu nosacījumus, 
+   var stāstīt savus risinājumus pie tāfeles, atrod 
+   nepilnības risinājumos (izlaisti gadījumi, nepamatoti soļi).
+   Uz nesagrafētas tāfeles ar brīvu roku zīmē dažādas figūras
+4. Matemātikas tematu apguvē un katrā uzdevumā saredz tā galveno 
+   modeli, cenšas biežāk saprast un retāk iekalt.
+5. Apgūst izplatītās matemātisko pamatojumu struktūras (*patterns*)
+   jeb pierādījumu metodes (vidējās vērtības metode, ekstremālais elements,
+   invariants, pierādījums no pretējā, uzdevumu interpretācijas un pārveidojumi). 
+6. Olimpiādē racionāli plāno laiku, pagūst korekti pierakstīt atrisinājumus.
+7. Precīzi izmanto saikļus “un”, “vai”, "bet"; 
+   veic loģiskus secinājumus vienā virzienā vai abos virzienos.
+8. Izmanto matemātisko radošumu un izvēlas soļus arī uzdevumiem, 
+   kuru atrisināšanas procedūra nav iepriekš zināma 
+   (Polya, 1957), (Zeitz, 2006).  
+   Piemēram, noskaidro doto un prasīto; izpēta mazos gadījumus, 
+   realizē atrisinājuma soļu secību (*Saprašana → Izpēte → Pārformulēšana → Risināšana → Atskats*)   
+10. Izkopj savu intuīciju, iztēli, uzmanību.
+   Dalībnieki attīsta spēju nepadoties pārsteidzīgiem 
+   secinājumiem vai vienkāršojumiem, neiekrist "lamatās". 
 
-**Matemātiskās izziņas ieradumi:**  
-Sekmīga matemātikas apguve neaprobežojas ar tehniskām prasmēm.
-Ļoti palīdz cilvēcīgās īpašības, piemēram, savstarpēja cieņa un
-patiesības mīlestība. Dalībnieki klausās savus kolēģus -
-runātājus pie tāfeles, pieklājīgi uzdod jautājumus vai ceļ iebildumus.
-Šajā vecumposmā ar dalībniekiem par matemātiku parasti var runāt tāpat kā ar
-pieaugušajiem: nosaukt lietas īstajos vārdos, atzīt, ka kāds risinājums ir
-nepilnīgs, un neizlikties, ka atbilde ir zināma, ja tā nav zināma.
-Pulciņa dalībnieki cenšas izbrīvēt laiku, lai varētu piedalīties olimpiādēs
-vai citos brīvprātīgos STEM pasākumos.
+Matemātikas apguve neaprobežojas ar tehniskām prasmēm.
+Ir svarīgas cilvēcīgās īpašības - savstarpēja cieņa un
+patiesības mīlestība. Dalībnieki klausās savus kolēģus pie tāfeles
+un uzstājas paši. 
 
 ### Mācību pieeja
 
 Fakultatīva mācību pieeju nosaka daži apzināti izraudzīti principi:
 
-* **Viengadu cikls ar atjaunotu uzdevumu bāzi.** Tematu saraksts katru gadu ir
-  viens un tas pats, jo grupas sastāvs katru gadu ir jauns. Tas ļauj tematus
-  sakārtot vienā loģiskā secībā (nevis divos diverģentos A/B komplektos) un
-  katram tematam uzkrāt arvien labāku paraugpiemēru un uzdevumu kāpņu krājumu.
-  Uzdevumus atlasa no dažādiem gadiem, tāpēc arī atkārtoti dalībnieki tos pašus
-  uzdevumus neredz. Katru gadu noteikti mainās pēdējā gada olimpiāžu komplekti,
-  ko analizē uzreiz pēc attiecīgās olimpiādes.
-* **Viens temats - divas nodarbības.** Katram tematam atvēlētas divas secīgas
-  nodarbības: pirmajā metodi ievieš ar paraugpiemēriem, otrajā seko patstāvīga
-  prakse ar dažādotiem un "maskētiem" uzdevumiem. Ilgāku blokveida
-  padziļināšanu apzināti nelietojam: noturībai vērtīgāk ir tematam atgriezties
-  vēlāk - atkārtojuma jautājumos pēc 2 un 6 nedēļām un pirmsolimpiāžu jauktajās
-  lapās (izkliedētā atkārtošana un izvilkšanas prakse).
-* **Mazas grupas priekšrocība - semināra formāts.** Ar 4-6 dalībniekiem katrs
-  var katrā nodarbībā tikt pie tāfeles. Tāpēc lielāku daļu laika veltām
-  risinājumu izklāstam un tā kritikai, nevis skolotāja stāstījumam. Skolotājs
-  uzdod "recenzenta" jautājumus ("kurā solī tu izmantoji, ka $n$ ir nepāra?",
-  "vai šis gadījums ir vienīgais?"), un pārējie dalībnieki mācās tos uzdot paši.
-* **Diferencēšana starp 9. un 10. klasi.** Uzdevumu kāpnēs vienam un tam pašam
-  tematam ir gan 9. klases, gan 10. klases, gan valsts olimpiādes uzdevumi.
-  Praksē 9. un 10. klases komplekti ir tuvi (bieži tas pats uzdevums ar citiem
-  skaitliskiem datiem), tāpēc grupu nav vajadzības dalīt - atšķiras tikai tas,
-  cik tālu pa kāpnēm katrs tiek.
-* **Kognitīvās slodzes vadība.** Jaunu metodi vienmēr ievada izstrādāts
-  paraugpiemērs, un tikai tad seko patstāvīgā risināšana; teorijas stāstījums
-  nepārsniedz 10 minūtes; palīdzību dod kā pakāpeniskas uzvednes (no "uzzīmē
-  attēlu" līdz metodes norādei), nevis gatavus risinājumus. Uzdevumu kāpnes
-  sākas ar iesildīšanās uzdevumiem, kurus var atrisināt arī bez jaunās metodes.
-* **Motivācijas ritms ap olimpiādēm.** Nedēļas pirms AMO, novada un valsts
-  olimpiādes notiek "sprinta" režīmā - iepriekšējo gadu komplektu izspēles
-  laika kontrolē, brīvprātīgi mājas komplekti; uzreiz pēc olimpiādes tiek
-  analizēti tās uzdevumi, kamēr interese svaiga.
-* **Saskaņošana ar skolas kursu.** Tematu secība ņem vērā to, kas jau ir mācīts
-  stundās. Piemēram, kvadrātvienādojumu un Vjeta formulas 9. klasē apgūst
-  mācību gada gaitā, tāpēc atbilstošais temats fakultatīvā ir gada beigās;
-  savukārt tie temati, kuriem skolas kursā priekšteču nav (invarianti, Dirihlē
-  princips, kongruences), var būt jebkurā vietā.
+* **Divgadu rotācija (A gads / B gads).** 7. un 8. klase mācās kopā (un daži 
+  var izvēlēties nākt abus gadus pēc kārtas), tāpēc
+  tematu komplekti mijas pa gadiem. Abu gadu temati ir sabalsoti pa pāriem
+  (piemēram, A gada paritātes invarianti ir saturiski saistīti ar B gada krāsojumu 
+  invariantiem), bet uzdevumu piemēri nepārklājas. Pirmais temats par
+  atrisinājumu struktūrām atkārtojas katru gadu, bet ar citiem uzdevumiem. 
+* **Viens temats - divas nedēļas.** Katram tematam
+  atvēlētas divu nedēļu abas nodarbības (katra 40 minūtes). 
+  Katras nedēļas 1.nodarbībā ievieš metodi ar paraugpiemēriem, 
+  2.nodarbībā risina uzdevumus, kuros metode var būt arī noslēpta.
+  Mēdz būt arī atkārtojuma nodarbības, kas veltītas vairākiem tematiem, piemēram, 
+  gatavošanās nodarbības pirms olimpiādēm. 
+* **Kognitīvās slodzes vadība.** Jaunu metodi ievada 
+  paraugpiemērs, kas parasti saistās ar jau esošām zināšanām. Teorija 
+  nepārsniedz 10 minūtes. 1.nodarbības paraugpiemēriem mēdz būt izdales lapās 
+  pakāpeniskas uzvednes; pilnu atrisinājumu tajās nav. 2.nodarbībā aplūkojamās 
+  uzdevumu kāpnes sākas ar vienkāršākiem (iesildīšanās) uzdevumiem un 
+  var beigties ar grūtākiem uzdevumiem, kam vajag kombinētas prasmes.
+* **Motivācijas ritms ap olimpiādēm.** Nedēļas pirms AMO un NOL notiek
+  "sprinta" režīmā; var risināt agrāko gadu komplektus ar laika kontroli, 
+  drīz pēc olimpiādes tās saturu analizē fakultati'vā. Tematus bez ievērojamām 
+  priekšzināšanām (spēles, loģika) plānojam periodos, kas tālāki no olimpiādēm.
 * **Iekļaušana arī tad, ja nodarbība daļēji kavēta.** Nodarbības otrā puse
   (uzdevumu kāpnes) ir pašpietiekama: vēlāk atnācis dalībnieks saņem temata
-  atgādni un var pieslēgties darbam. Fakultatīva mājaslapā pēc katras
-  nodarbības publicē īsu žurnālu ("ko darījām"), atgādni un uzdevumus ar
-  pakāpeniski atveramām uzvednēm, lai kavētāji "neizkristu no konteksta".
+  atgādni un var pieslēgties arī 2.nodarbībā. Fakultatīva mājaslapā 
+  var ievietot žurnālu ("ko darījām nodarbībā"), atgādni un uzdevumus ar
+  pakāpeniski atveramām uzvednēm.
 
-## Mācību satura plānojums
+[Nodarbību grafiks](https://kapsitis.github.io/nms-courses/matf910/26_27/schedule/)
 
-Mācību saturā ir 10 temati pa 2 nodarbībām; pārējās nodarbību nedēļas aizņem
-sacensības un ar tām saistītie sprinti. Tipisks gada karkass
-(R - rudens, P - pavasara semestra nedēļa):
-
-| Nedēļas | Saturs |
-|---|---|
-| R1-R2 | 1. temats |
-| R3 | Skolas olimpiāde |
-| R4-R9 | 2.-4. temats |
-| R10 | AMO gatavošanās |
-| R11-R12 | AMO analīze |
-| R13 | Rudens kopsavilkums |
-| P1-P2 | 5. temats |
-| P3-P4 | NOL sprints (2. kārta 9.-12. klasēm ir jau februārī) |
-| P5 | NOL analīze |
-| P6-P11 | 6.-8. temats |
-| P12 | Valsts olimpiādes iesildīšanās; pārējiem "Latvijas kauss" un "Ķengurs" |
-| P13 | Valsts olimpiādes analīze |
-| P14-P17 | 9.-10. temats; pavasara kopsavilkums |
-
-Konkrētas nodarbību nedēļas sk. [sākumlapas]({{ '/' | relative_url }}) sadaļā
-"9.-10.kl. nodarbību plāns".
-
-Salīdzinājumā ar 7.-8. klašu plānu pavasara puse ir sablīvēta agrāk: novada
-olimpiādes 2. kārta 9.-12. klasēm notiek februārī, nevis martā, tāpēc pirms tās
-paspējam apgūt tikai vienu jaunu tematu, un NOL sprints iekrīt tūlīt pēc ziemas
-brīvdienām. Turpretī aprīlis 9.-10. klasēs ir saturīgāks nekā jaunākajās klasēs,
-jo notiek valsts olimpiādes 3. kārta. AMO gatavošanai atvēlēta viena nedēļa, bet
-analīzei divas: 9. un 10. klases komplektos kopā ir desmit uzdevumi, un pēc
-olimpiādes tos izrunāt ir vērtīgāk nekā pirms tās trenēties "tukšā".
 
 ## Mācību saturs
 
@@ -629,45 +546,43 @@ mājaslapa - tur pēc katras nodarbības publicē īsu žurnālu, atgādni un da
 lapas uzdevumus ar pakāpeniski atveramām uzvednēm, bet pilnus atrisinājumus -
 ar aptuveni nedēļas aizturi.
 
+
+
+
+
+
 Katram tematam, visticamāk, būs sagatavoti sekojoši mācību materiāli:
 
-* **Temata kartiņa:** 1-2 teikumos temata mērķi, ko atlasīt no uzdevumu krātuves
-  (atbilstoši `models`, `topics`, `methods`, `questionTypes`);
-  saraksts ar 10-15 pagātnes olimpiāžu uzdevumiem (ar linkiem, ID) par tematu.
-  Priekšzināšanas no standartkursa un arī tas, ko 10. klase jau zina, bet
-  9. klase vēl nē (piemēram, darbības ar kvadrātsaknēm vai kvadrātfunkcijas
-  pētīšana). Uz to links mūsu mājaslapā.
-* **Divi vai trīs paraugpiemēri:** - ar pilnu risinājumu un ieteikumiem
-  vairākos soļos. Tie domāti skolotājam (var nebūt izdales materiālos);
+* **Temata kartiņa:** Metodiskais materiāls pasniedzējam pašam - atgādina temata 
+  mērķus; vaicājums, kas atlasa piemērotus uzdevumus no Eliozo šķirotāja; 
+  saraksts ar 10-15 pagātnes olimpiāžu uzdevumiem (ar linkiem, ID) par tematu. 
+  Priekšzināšanas no standartkursa un arī tas, ko 8.klase jau zin, bet 7.klase 
+  vēl nē (7. klasē vēl nav negatīvo pakāpju, utml.). Uz tematu kartiņām ir 
+  katra temata links fakultatīva mājaslapā.
+* **Divi vai trīs paraugpiemēri:** - ar pilnu risinājumu un ieteikumiem 
+  vairākos soļos. Tie domāti skolotājam (var nebūt izdales materiālos); 
   vienā nodarbībā izstāsta 1-2 paraugpiemērus.
-* **Divas uzdevumu kāpnes - aptuveni 16 uzdevumi augošā grūtībā:** Katrai no temata
-  abām nodarbībām ir aptuveni 2 iesildīšanās uzdevumi, aptuveni 4 uzdevumi
-  ar temata tiešu lietojumu, aptuveni 2 uzdevumi ar "maskētu" metodi vai
-  metožu kombināciju. Kāpņu augšgalā ir vismaz viens valsts olimpiādes līmeņa
-  uzdevums. Katram kāpņu uzdevumam ir arī uzvednes un avota ID.
-  No kāpnēm iegūstamas abu nodarbību darba lapas.
-* **Izdales materiāli:** (A) Atgādne: Teorijas kopsavilkums plus 2 iesildīšanās uzdevumi
-  (ap 1 lpp. - katrā nodarbībā cita). (B) Darba lapa: Uzdevumi no
-  uzdevumu kāpnēm, kaut kādi citi ieteikumi (ap 2 lpp. - tā pati abās temata nodarbībās).
-* **Atkārtojuma jautājumi:** 5-8 īso atbilžu testu jautājumi utml., ko izmanto semestra beigu
-  kopsavilkumu nodarbībās, pirms-olimpiāžu iesildīšanās utml.
-* **Mājas komplekts:** 5-6 ne-grūti uzdevumi (ar pieejamām atbildēm) saistīti ar
-  tematu. Nevienam neliek to mājās pildīt, bet var noderēt, ja kāds kaut ko nokavējis
-  vai aktīvi gatavojas pirms olimpiādes.
+* **Divas uzdevumu kāpnes - pavisam 10-12 uzdevumi augošā grūtībā:**: Katrai no temata 
+  abām nodarbībām ir 1-2 iesildīšanās uzdevumi, aptuveni 3-4 uzdevumi 
+  ar temata tiešu lietojumu, 1-2 uzdevumi ar "maskētu" metodi vai 
+  metožu kombināciju. Kāpņu uzdevumiem norādīts avota ID. 
+* **Iknedēļas darba lapa:** (A) Atgādne: Teorijas kopsavilkums plus 2 iesildīšanās uzdevumi 
+  (ap 1 lpp. - katrā nodarbībā cita). (B) Uzdevumi līdzīgi 
+  uzdevumu kāpnēm. (C) Nobeiguma mini-jautājumi. 
+
 
 ## Programmas materiālais un finansiālais nodrošinājums
 
-ĀVĢ dibinātājs ir Rīgas pilsētas pašvaldība. Neko atšķirīgu
-no parastas skolas infrastruktūras (tāfele, lupata, projektors vai interaktīvā tāfele)
-fakultatīvam nevajag.
-Nodarbībās izmantojam arī darba lapas; varētu būt arī uzskates līdzekļi,
-kurus uz nodarbību atnes skolotājs.
+ĀVĢ dibinātājs ir Rīgas pilsētas pašvaldība. Izmantojama tradicionālā skolas
+infrastruktūra (tāfele, lupata, un/vai interaktīvā tāfele). 
+Nodarbībās plaši izmantojam arī darba lapas un rūtiņu papīru.
 
 ## Programmas īstenošanai nepieciešamā personāla saraksts
 
 Programmas visu darbību īstenošanai (mācību materiālu izveidei, nodarbību vadīšanai un
 administratīvajiem pienākumiem) vajadzīgs viens cilvēks ar augstāko izglītību matemātikā, citā
 saistītā jomā vai pedagoģijā. Nodarbības var papildināt ar vieslektoriem.
+
 
 ## Izmantotā literatūra un mācību līdzekļi
 
