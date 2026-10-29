@@ -402,6 +402,7 @@ ekstremālā elementa metodi.
 
 * SR: Lieto vienkāršo un vispārināto Dirihlē principu, patstāvīgi izvēloties 
   "trušus" un "kastes" (atlikumu klases, krāsas, plaknes apgabalus, u.c.).
+* SR: (Caurviju) Saskaita objektus, izmantojot reizināšanas un saskaitīšanas likumus.
 * SR: Sāk spriedumu no ekstremālā elementa ("aplūkojam lētāko / lielāko / malējo..."), 
   lai iegūtu novērtējumu, balstoties uz elementu skaitu kopā.
 * SR: Optimizācijas uzdevumos ("atrast lielāko ...") — konstruē piemēru 

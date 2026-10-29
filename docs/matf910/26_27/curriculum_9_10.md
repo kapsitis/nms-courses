@@ -223,6 +223,10 @@ Nevienādību pierādīšana bez matemātiskās analīzes.
   tām kā uz "zināmām formulām".
 * SR: Veic darbības ar daļveida izteiksmēm un kvadrātsaknēm; nosaka definīcijas
   apgabalu un pārbauda, vai reizināšana ar saucēju nemaina nevienādības zīmi.
+* SR: Substitūcijas metode, nevienādības ar 4. vai 6.pakāpes polinomiem vai 
+  vairāku mainīgo polinomiem. 
+* SR: Izteiksmju pārveidojumi par vairāku pilno kvadrātu summu. Aritmētiskais un 
+  ģeometriskais vidējais.
 
 **Piemēri:** [LV.NOL.2025.9.1](https://eliozo.dudajevagatve.lv/problem?problemid=LV.NOL.2025.9.1)
 (izteiksme ar $20252024^2$ - apzīmējums $n$ un starpības kvadrāts),
