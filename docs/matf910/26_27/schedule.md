@@ -21,9 +21,9 @@ Pavasara semestrī datumi var mainīties, ja pulciņi vairs nav piektdienā.
 | 2026-10-09 | **9.2.B.** Izteiksmes un nevienādības: Daļas un saknes [2.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class2/' | releative_url }}) |
 | 2026-10-16 | **Īso atbilžu tests.** [Jautājumi]({{ '/matf910/26_27/910SHORT_ANSWERS/test19_intermediate/' | releative_url }}) |
 | - | *Rudens brīvdienas 19.-23. oktobris* |
-| **AMO gatavošanās** | **AMO gatavošanās** [Svēršanas uzdevumi]({{'/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/' | relative_url }}) |
-| 2026-10-30 | **AMO gatavošanās.A.** Svēršanas uzdevumi [1.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/class1/' | relative_url }}) |
-| 2026-11-06 | **AMO gatavošanās.B.** Svēršanas uzdevumi [2.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/class2/' | relative_url }}) |
+| **AMO gatavošanās** | **AMO gatavošanās** [Svēršanas uzdevumi]({{'/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/' | relative_url }}) |
+| 2026-10-30 | **AMO gatavošanās.A.** Svēršanas uzdevumi [1.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class1.pdf' | relative_url }}) |
+| 2026-11-06 | **AMO gatavošanās.B.** Svēršanas uzdevumi [2.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class2.pdf' | relative_url }}) |
 | **9.3. temats** | Dalāmība, atlikumi un kongruences |
 | 2026-11-13 | **9.3.A.** Dalāmība, atlikumi un kongruences |
 | 2026-11-20 | **9.3.B.** Dalāmība, atlikumi un kongruences |
