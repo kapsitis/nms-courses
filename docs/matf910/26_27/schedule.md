@@ -18,18 +18,19 @@ Pavasara semestrī datumi var mainīties, ja pulciņi vairs nav piektdienā.
 | **9.2. temats** | [Izteiksmes un nevienādības: Pilnā kvadrāta metode]({{ '/matf910/26_27/910_expressions_inequalities/' | relative_url }}) |
 | 2026-09-25 | **9.2.A.** Izteiksmes un nevienādības: Identitātes un pilnais kvadrāts [1.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class1/' | relative_url }}) |
 | 2026-10-02 | **9.2.B.** Izteiksmes un nevienādības: Daļas un saknes [2.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class2/' | releative_url }}) |
-| **9.3. temats** | Dalāmība, atlikumi un kongruences |
-| 2026-10-09 | **9.3.A.** Dalāmība, atlikumi un kongruences |
-| 2026-10-16 | **9.3.B.** Dalāmība, atlikumi un kongruences |
+| 2026-10-09 | **9.2.B.** Izteiksmes un nevienādības: Daļas un saknes [2.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class2/' | releative_url }}) |
+| 2026-10-16 | **Īso atbilžu tests.** [Jautājumi]({{ '/matf910/26_27/910SHORT_ANSWERS/test19_intermediate/' | releative_url }}) |
 | - | *Rudens brīvdienas 19.-23. oktobris* |
-| **9.4. temats** | Trijstūru līdzība un Pitagora teorēma |
-| 2026-10-30 | **9.4.A.** Trijstūru līdzība un Pitagora teorēma |
-| 2026-11-06 | **9.4.B.** Trijstūru līdzība un Pitagora teorēma |
-| 2026-11-13 | **AMO gatavošanās**. Atklātajai olimpiādei līdzīgi uzdevumi |
-| 2026-11-20 | **AMO gatavošanās**. Atklātajai olimpiādei līdzīgi uzdevumi |
+| **AMO gatavošanās** | **AMO gatavošanās** [Svēršanas uzdevumi]({{'/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/' | relative_url }}) |
+| 2026-10-30 | **AMO gatavošanās.A.** Svēršanas uzdevumi [1.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/class1/' | relative_url }}) |
+| 2026-11-06 | **AMO gatavošanās.B.** Svēršanas uzdevumi [2.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/class2/' | relative_url }}) |
+| **9.3. temats** | Dalāmība, atlikumi un kongruences |
+| 2026-11-13 | **9.3.A.** Dalāmība, atlikumi un kongruences |
+| 2026-11-20 | **9.3.B.** Dalāmība, atlikumi un kongruences |
 | - | *AMO, 22.novembrī* |
-| 2026-11-27 | **AMO analīze** |
-| 2026-12-04 | **AMO analīze** (9. un 10. klases komplekti) |
+| **9.4. temats** | Trijstūru līdzība un Pitagora teorēma |
+| 2026-11-27 | **9.4.A.** Trijstūru līdzība un Pitagora teorēma |
+| 2026-12-04 | **9.4.B.** Trijstūru līdzība un Pitagora teorēma |
 | 2026-12-11 | Kopsavilkums tematiem 1.-4., individuāls tests |
 | - | *Ziemas brīvdienas* |
 | **9.5. temats** | Invarianti, monovarianti un spēles |
