@@ -12,3 +12,5 @@ matf910/26_27/910_expressions_inequalities/matf910-2026_27-910_expressions_class
 matf78/26_27/78_pigeonhole/matf78-2026_27-78_pigeonhole-problems.pdf
 matf78/26_27/78_pigeonhole/matf78-2026_27-78_pigeonhole-class1.pdf
 matf78/26_27/78_pigeonhole/matf78-2026_27-78_pigeonhole-class2.pdf
+matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class1.pdf
+matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class2.pdf
