@@ -99,7 +99,8 @@ Fakultatīvam būtiskas šādas caurviju prasmes:
    kuru atrisināšanas procedūra nav iepriekš zināma 
    (Polya, 1957), (Zeitz, 2006).  
    Piemēram, noskaidro doto un prasīto; izpēta mazos gadījumus, 
-   realizē atrisinājuma soļu secību (*Saprašana → Izpēte → Pārformulēšana → Risināšana → Atskats*)   
+   realizē atrisinājuma soļu secību 
+   (*Saprašana → Izpēte → Pārformulēšana → Risināšana → Atskats*.)
 10. Izkopj savu intuīciju, iztēli, uzmanību.
    Dalībnieki attīsta spēju nepadoties pārsteidzīgiem 
    secinājumiem vai vienkāršojumiem, neiekrist "lamatās". 
@@ -370,8 +371,8 @@ Ievieš jautājumu tipus un atbilstošās atrisinājumu struktūras.
   gadījumus tā, lai būtu redzams, ka nekas nav izlaists.
 * SR: Izmanto mērķtiecīgu risināšanas secību. Piemēram, 
   Saprast (tekstu), izpētīt (uzdevuma modeli), īstenot (risināšanas plānu), 
-  atskatīties (uz risinājumu). (*En: Understand → Explore → Transform → Attack → Review.*)
-  jeb *Saprašana → Izpēte → Pārformulēšana → Risināšana → Atskats*.
+  atskatīties (uz risinājumu). (*En: Understand → Explore → Transform → Attack → Review.*
+  jeb *Saprašana → Izpēte → Pārformulēšana → Risināšana → Atskats*.)
 
 **Piemēri:** [LV.NOL.2024.7.2](https://eliozo.dudajevagatve.lv/problem?problemid=LV.NOL.2024.7.2) 
 (atrast lielāko: piemērs + uzlabošanas neiespējamība), 

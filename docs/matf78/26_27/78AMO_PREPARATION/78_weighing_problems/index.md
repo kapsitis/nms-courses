@@ -420,40 +420,7 @@ Rindas tabulai `skos-topics.csv` (zem `WeighingProblems`, `2.5.4.x`):
   smagākā noskaidrošana* / *Finding both the minimum and the maximum*.
 
 
-## SPARQL vaicājums (temati)
 
-**Kā importēt/atjaunot uzdevumus un metadatu klasifikatorus:**
-
-Lokālā krātuve ir iegulta `pyoxigraph` datubāze (RocksDB direktorija), nevis
-serveris: portu un servisu nav, un dati tiek lasīti tieši no diska. Tās atrašanās
-vietu nosaka vides mainīgais `OXIGRAPH_DB_PATH`
-(`qualification-project\eliozoapp\data\oxigraph_db`). Sīkāk sk.
-`eliozo-setup\REQUEST015_LOCAL_oxigraph-workstation-setup.md`.
-
-Pirms ielādes jāaptur Flask, jo krātuve izmanto ekskluzīvu slēdzeni. Ielāde
-izdzēš krātuvi un uzbūvē to no jauna (dažas sekundes), tāpēc to var droši
-atkārtot:
-
-```powershell
-cd $env:USERPROFILE\workspace\qualification-project\eliozoapp
-$setup = "..\..\worksheet-generation-with-llms\scripts\setup"
-..\venv-eliozo\Scripts\python.exe -m eliozo_dao.load_rdf "$setup\resources" "$setup\temp"
-```
-
-Bez argumentiem `load_rdf` ņem `resources` un `eliozoapp\data\problem_ttl`, nevis
-`temp`, tāpēc abas direktorijas jānorāda skaidri.
-
-Pirms tam, ja mainījušies avoti, jāpārģenerē TTL faili:
-
-* **Uzdevumi** (`math\problembase\...\content_lv.md`, tostarp `* topic: ...`
-  marķējumi) nonāk `temp\*.ttl`, palaižot `problems_to_turtle.py` direktorijā
-  `worksheet-generation-with-llms\scripts\setup`. Skripts vispirms izdzēš `temp`.
-* **Klasifikatori** (`resources\skos-topics.ttl` u.c.) tiek pārģenerēti ar
-  `metadata_export.py` tajā pašā direktorijā. Tas lejupielādē datus no Google
-  izklājlapām un pārraksta arī `resources\skos-topics.csv`, tāpēc jaunajiem
-  tematiem vispirms jābūt izklājlapā.
-
-Pārbaude: šīs nodarbības vaicājumam jāatgriež $35$ dažādi `?problemID`.
 
 **SPARQL vaicājums, izmantojot jaunos tematus:** 
 
