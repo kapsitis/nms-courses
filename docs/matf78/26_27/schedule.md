@@ -24,7 +24,7 @@ Pavasara semestrī arī datumi var mainīties, ja pulciņi vairs nav piektdienā
 | 2026-09-18 | **7.1.B.** Atrisinājumu struktūras: Vispārīgi un atsevišķi apgalvojumi [2.materiāls (pdf)]({{ '/matf78/26_27/78_solution_structure/matf78-2026_27-78_solution_structure-class2.pdf' | relative_url }}) |
 | **7.2. temats** | [Invarianti: Kas saglabājas, veicot atļautos gājienus]({{ '/matf78/26_27/78_invariants/' | relative_url }}) |
 | 2026-09-25 | **7.2.A.** Invarianti: Skaitliski invarianti [1.materiāls (pdf)]({{ '/matf78/26_27/78_invariants/matf78-2026_27-78_invariants-class1.pdf' | relative_url }}) |
-| 2026-09-02 | **7.2.B.** Invarianti: Rūtiņu krāsojumi [2.materiāls (pdf)]({{ '/matf78/26_27/78_invariants/matf78-2026_27-78_invariants-class2.pdf' | relative_url }}) |
+| 2026-10-02 | **7.2.B.** Invarianti: Rūtiņu krāsojumi [2.materiāls (pdf)]({{ '/matf78/26_27/78_invariants/matf78-2026_27-78_invariants-class2.pdf' | relative_url }}) |
 | **7.3. temats** | [Dirihlē princips: Kad (trušu) sadursmes ir neizbēgamas]({{ '/matf78/26_27/78_pigeonhole/' | relative_url }}) |
 | 2026-10-09 | **7.3.A.** Dirihlē princips: Truši un būri [1.materiāls (pdf)]({{ '/matf78/26_27/78_pigeonhole/matf78-2026_27-78_pigeonhole-class1.pdf' | relative_url }}) |
 | 2026-10-16 | **7.3.B.** Dirihlē princips: Novērtējumi [2.materiāls (pdf)]({{ '/matf78/26_27/78_pigeonhole/matf78-2026_27-78_pigeonhole-class2.pdf' | relative_url }}) |
@@ -32,9 +32,9 @@ Pavasara semestrī arī datumi var mainīties, ja pulciņi vairs nav piektdienā
 | **AMO gatavošanās** | **AMO gatavošanās** [Svēršanas uzdevumi]({{'/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/' | relative_url }}) |
 | 2026-10-30 | **AMO gatavošanās.A.** Svēršanas uzdevumi [1.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/matf78-2026_27-78AMO_PREPARATION-78_weighing_problems-class1.pdf' | relative_url }}) |
 | 2026-11-06 | **AMO gatavošanās.B.** Svēršanas uzdevumi [2.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/matf78-2026_27-78AMO_PREPARATION-78_weighing_problems-class2.pdf' | relative_url }}) |
-| **7.4. temats** | Dalāmība un atlikumi: Darbības ar dažādu krāsu skaitļiem |
-| 2026-11-13 | **7.4.A.** Dalāmība un atlikumi |
-| 2026-11-20 | **7.4.B.** Dalāmība un atlikumi |
+| **7.4. temats** | [Dalāmība un atlikumi: Darbības ar dažādu krāsu skaitļiem]({{ '/matf78/26_27/78_remainders/' | relative_url }}) |
+| 2026-11-13 | **7.4.A.** Dalāmība un atlikumi: Atlikumu klases un periodi [1.materiāls (pdf)]({{ '/matf78/26_27/78_remainders/matf78-2026_27-78_remainders-class1.pdf' | relative_url }}) |
+| 2026-11-20 | **7.4.B.** Dalāmība un atlikumi: Dalāmības pazīmes un neiespējamība [2.materiāls (pdf)]({{ '/matf78/26_27/78_remainders/matf78-2026_27-78_remainders-class2.pdf' | relative_url }}) |
 | - | *AMO, 22.novembrī* |
 | 2026-11-27 | **AMO analīze** |
 | 2026-12-04 | Kopsavilkums tematiem 1.-4., individuāls tests |

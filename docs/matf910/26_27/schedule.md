@@ -7,7 +7,7 @@ permalink: /matf910/26_27/schedule/
 
 *Piezīme:* Novada olimpiāde 9.-12. klasēm notiek aptuveni mēnesi agrāk 
 nekā 7.-8. klasēm, tāpēc arī "NOL gatavošanās" un "NOL analīze" ir agrāk
-nekā [7.-8.klašu nodarbību plānā]({{ '' | relative_url }})
+nekā [7.-8.klašu nodarbību plānā]({{ '/matf78/26_27/schedule/' | relative_url }})
 Pavasara semestrī datumi var mainīties, ja pulciņi vairs nav piektdienā.
 
 | Nedēļa | Temats |
@@ -17,16 +17,16 @@ Pavasara semestrī datumi var mainīties, ja pulciņi vairs nav piektdienā.
 | 2026-09-18 | **9.1.B.** Atrisinājumu struktūras: Pierādījumi no pretējā [2.materiāls (pdf)]({{ '/matf910/26_27/910_solution_structure/matf910-2026_27-910_solution_structure-class2.pdf' | relative_url }}) |
 | **9.2. temats** | [Izteiksmes un nevienādības: Pilnā kvadrāta metode]({{ '/matf910/26_27/910_expressions_inequalities/' | relative_url }}) |
 | 2026-09-25 | **9.2.A.** Izteiksmes un nevienādības: Identitātes un pilnais kvadrāts [1.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class1/' | relative_url }}) |
-| 2026-10-02 | **9.2.B.** Izteiksmes un nevienādības: Daļas un saknes [2.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class2/' | releative_url }}) |
-| 2026-10-09 | **9.2.B.** Izteiksmes un nevienādības: Daļas un saknes [2.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class2/' | releative_url }}) |
-| 2026-10-16 | **Īso atbilžu tests.** [Jautājumi]({{ '/matf910/26_27/910SHORT_ANSWERS/test19_intermediate/' | releative_url }}) |
+| 2026-10-02 | **9.2.B.** Izteiksmes un nevienādības: Daļas un saknes [2.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class2/' | relative_url }}) |
+| 2026-10-09 | **9.2.B.** Izteiksmes un nevienādības: Daļas un saknes [2.materiāls]({{ '/matf910/26_27/910_expressions_inequalities/class2/' | relative_url }}) |
+| 2026-10-16 | **Īso atbilžu tests.** [Jautājumi]({{ '/matf910/26_27/910SHORT_ANSWERS/test19_intermediate/' | relative_url }}) |
 | - | *Rudens brīvdienas 19.-23. oktobris* |
 | **AMO gatavošanās** | **AMO gatavošanās** [Svēršanas uzdevumi]({{'/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/' | relative_url }}) |
 | 2026-10-30 | **AMO gatavošanās.A.** Svēršanas uzdevumi [1.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class1.pdf' | relative_url }}) |
 | 2026-11-06 | **AMO gatavošanās.B.** Svēršanas uzdevumi [2.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class2.pdf' | relative_url }}) |
-| **9.3. temats** | Dalāmība, atlikumi un kongruences |
-| 2026-11-13 | **9.3.A.** Dalāmība, atlikumi un kongruences |
-| 2026-11-20 | **9.3.B.** Dalāmība, atlikumi un kongruences |
+| **9.3. temats** | [Dalāmība, atlikumi un kongruences: Skaitļi pa atlikumu klasēm]({{ '/matf910/26_27/910_congruences/' | relative_url }}) |
+| 2026-11-13 | **9.3.A.** Kongruences: Periodi un dalāmība visiem n [1.materiāls (pdf)]({{ '/matf910/26_27/910_congruences/matf910-2026_27-910_congruences-class1.pdf' | relative_url }}) |
+| 2026-11-20 | **9.3.B.** Kongruences: Neiespējamība pēc moduļa [2.materiāls (pdf)]({{ '/matf910/26_27/910_congruences/matf910-2026_27-910_congruences-class2.pdf' | relative_url }}) |
 | - | *AMO, 22.novembrī* |
 | **9.4. temats** | Trijstūru līdzība un Pitagora teorēma |
 | 2026-11-27 | **9.4.A.** Trijstūru līdzība un Pitagora teorēma |
