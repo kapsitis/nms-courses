@@ -12,6 +12,11 @@ garus indukcijas pierādījumus. No tā izriet trīs galvenās tehnikas:
 1. **Pakāpju un virkņu atlikumi** — periods pēc moduļa $10$, $100$, $m$;
    rekurentai virknei ($s_{k+1} = 100 s_k + 37$) atlikumu virkne arī ir
    rekurenta, tātad periodiska, un periods jāpamato, nevis tikai "jāredz".
+   Kāpinātāju samazina pēc **perioda garuma**, nevis pēc tā paša moduļa
+   ($3^6 \equiv 1 \pmod 7$, tātad $3^{100} \equiv 3^{4} \pmod 7$). Šī
+   novērojuma vispārinājumu — **mazo Fermā teorēmu** $a^{p-1} \equiv 1 \pmod p$
+   ($p$ pirmskaitlis, $p \nmid a$) — formulējam un lietojam (1. nodarbības
+   teorijā); tās pierādījums nav obligāts.
 2. **Dalāmība visiem $n$** — sadala moduli savstarpēji pirmos reizinātājos
    ($252 = 4 \cdot 7 \cdot 9$, $120 = 8 \cdot 3 \cdot 5$) un katram pārlasa
    atlikumu tabulu; vai sadala izteiksmi secīgu skaitļu reizinājumā.
@@ -24,9 +29,9 @@ Tvērumā ietilpst arī atlikumu klases kā Dirihlē "kastes" (kvadrātu atlikum
 $\bmod 5, 7, 13$) un vienkārša Ķīnas atlikumu teorēma divu–trīs savstarpēji
 pirmu moduļu gadījumā (aritmētisko progresiju kopīgie locekļi).
 
-**Neietilpst** (atliekam uz $11.-12.$ klasi vai citiem tematiem): Fermā mazā
-teorēma un Eilera teorēma kā formulēti rezultāti (to vietā — konkrēta
-atlikumu tabula vai periods; skolēns, kas teorēmu zina, to drīkst lietot),
+**Neietilpst** (atliekam uz $11.-12.$ klasi vai citiem tematiem): mazās
+Fermā teorēmas pierādījums un Eilera teorēma $a^{\varphi(m)} \equiv 1 \pmod m$
+saliktam modulim (tur periodu atrod ar konkrētu atlikumu tabulu),
 kvadrātiskie atlikumi un Ležandra simbols, pirmreizinātāja pakāpe faktoriālā
 (Ležandra formula), polinomu kongruences. Pirmskaitļu un dalītāju uzbūve un
 vienādojumi veselos skaitļos ar dalītāju pārlasi ir 8. temats; procesu

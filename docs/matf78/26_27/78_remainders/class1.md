@@ -32,6 +32,21 @@ ir atkarīgs tikai no iepriekšējā, tad, līdzko kāda vērtība atkārtojas,
 atkārtojas arī viss turpinājums. Lai atrastu $N$-to locekli, atrod $N$
 atlikumu, dalot ar perioda garumu.
 
+*Kāpēc daļskaitļa decimāldaļa ir periodiska?* Dalot, piemēram, $1$ ar $7$
+stabiņā, katrā solī pašreizējam atlikumam $r$ "pieraksta nulli" un dala
+$10r$ ar $7$: iegūst nākamo ciparu un jaunu atlikumu. Tātad nākamais cipars un
+nākamais atlikums ir atkarīgi **tikai no pašreizējā atlikuma**. Atlikumi var
+būt tikai $1, 2, \ldots, 6$ (ja parādās $0$, dalīšana beidzas), tāpēc ne
+vēlāk kā pēc $6$ soļiem kāds atlikums atkārtojas — un no tā brīža atkārtojas
+arī cipari:
+
+| atlikums | $1$ | $3$ | $2$ | $6$ | $4$ | $5$ | $1$ | $\ldots$ |
+|---|---|---|---|---|---|---|---|---|
+| cipars | | $1$ | $4$ | $2$ | $8$ | $5$ | $7$ | $\ldots$ |
+
+Tātad $\frac{1}{7} = 0{,}(142857)$. Vispār, dalot ar $b$, periods nav garāks
+par $b - 1$ cipariem.
+
 **1.piemērs:** Māris saskaitīja visus naturālos skaitļus no $1$ līdz $n$.
 Vai var gadīties, ka summas pēdējais cipars ir **(A)** $8$, **(B)** $9$?
 
@@ -98,7 +113,27 @@ dalot ar $2011$, atlikumā iegūst $3$.
 -->
 
 
-## 3.uzdevums (LV.SOL.2006.7.3)
+## 3.uzdevums (LV.AMO.2006.7.1)
+
+Vilcienā Rīga-Mehiko vietas numurētas ar naturāliem skaitļiem, sākot ar $1$
+(numerācija ir vienota visam vilcienam, t.i., ir tikai viena vieta ar numuru
+$1$, viena vieta ar numuru $2$ utt; numuri piešķirti virzienā no lokomotīves
+uz vilciena "asti"). Visos vagonos ir vienāds vietu skaits. Vietas ar
+numuriem $1996$ un $2015$ ir vienā vagonā, bet vietas ar numuriem $630$ un
+$652$ - dažādos vagonos, kas pie tam nav blakus viens otram. Cik vietu ir
+katrā vagonā?
+
+<!--
+Atbilde: 21. No 1996 līdz 2015 ir 20 vietas ⇒ k ≥ 20; starp 630 un 652 ir
+tikai 21 vieta (631–651), kas aizpilda vismaz vienu veselu vagonu ⇒ k ≤ 21.
+k = 20 neder: 2000 dalās ar 20, tātad 2000. vieta beidz vagonu un 1996, 2015
+ir dažādos vagonos. k = 21: 1995 = 95·21, tātad 1996–2016 ir 96. vagons;
+630 = 30·21 (30. vagons), 652 ir 32. vagonā.
+Ideja: vagona numurs ir dalījums, dalot (vietas numurs − 1) ar k.
+-->
+
+
+## 4.uzdevums (LV.SOL.2006.7.3)
 
 Andris uzrakstīja piecciparu skaitli, izsvītroja no tā vienu ciparu un iegūto
 četrciparu skaitli saskaitīja ar sākotnējo. Rezultātā viņš ieguva summu
@@ -112,7 +147,7 @@ abcd = 3473. Atbilde: 34734.
 -->
 
 
-## 4.uzdevums (LV.AMO.2016.9.4)
+## 5.uzdevums (LV.AMO.2016.9.4)
 
 Naturālu skaitļu virknes $1; 2; 2; 4; 8; 32; 48; \ldots$ katrs loceklis,
 sākot ar trešo, ir vienāds ar divu iepriekšējo locekļu nenulles ciparu
@@ -126,7 +161,7 @@ periods sākas, kad atkārtojas pāris (48; 192): no 7. locekļa periods ir 10.
 -->
 
 
-## 5.uzdevums (LV.NOL.2023.9.1)
+## 6.uzdevums (LV.NOL.2023.9.1)
 
 Dots, ka $x$ ir naturāls skaitlis. Kāds lielākais skaits skaitļu $x$;
 $x+2$; $x+4$; $x+6$; $x+8$ vienlaicīgi var būt pirmskaitļi?
@@ -140,7 +175,23 @@ gadījumi jāpārbauda atsevišķi. Kombinācija: atlikumu klases + pirmskaitļi
 -->
 
 
-## 6.uzdevums (LV.VOL.2004.9.3)
+## 7.uzdevums (LV.VOL.2018.9.2)
+
+Izvēlēti trīs dažādi naturāli skaitļi un aprēķināti to reizinājumi pa
+pāriem, iegūstot trīs reizinājumus. Pierādīt, ka šos reizinājumus, dalot ar
+$4$, vismaz divi dod vienādus atlikumus!
+
+<!--
+Gadījumi pēc atlikumiem, dalot ar 4:
+1) kāds skaitlis dalās ar 4 ⇒ divi reizinājumi ar to dod atlikumu 0;
+2) diviem skaitļiem vienāds atlikums q, trešajam p ⇒ abi reizinājumi ar trešo
+   dod atlikumu qp;
+3) atlikumi 1, 2, 3 ⇒ 1·2 ≡ 2 un 2·3 = 6 ≡ 2.
+Kombinācija: atlikumu reizināšana + pilna gadījumu pārlase.
+-->
+
+
+## 8.uzdevums (LV.VOL.2004.9.3)
 
 Jānītis grib uzrakstīt $n$ dažādus naturālus skaitļus tā, lai nekādu sešu
 uzrakstīto skaitļu summa nedalītos ar $6$. Vai tas ir iespējams, ja

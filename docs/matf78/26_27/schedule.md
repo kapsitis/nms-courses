@@ -32,12 +32,12 @@ Pavasara semestrī arī datumi var mainīties, ja pulciņi vairs nav piektdienā
 | **AMO gatavošanās** | **AMO gatavošanās** [Svēršanas uzdevumi]({{'/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/' | relative_url }}) |
 | 2026-10-30 | **AMO gatavošanās.A.** Svēršanas uzdevumi [1.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/matf78-2026_27-78AMO_PREPARATION-78_weighing_problems-class1.pdf' | relative_url }}) |
 | 2026-11-06 | **AMO gatavošanās.B.** Svēršanas uzdevumi [2.materiāls (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/matf78-2026_27-78AMO_PREPARATION-78_weighing_problems-class2.pdf' | relative_url }}) |
-| **7.4. temats** | [Dalāmība un atlikumi: Darbības ar dažādu krāsu skaitļiem]({{ '/matf78/26_27/78_remainders/' | relative_url }}) |
-| 2026-11-13 | **7.4.A.** Dalāmība un atlikumi: Atlikumu klases un periodi [1.materiāls (pdf)]({{ '/matf78/26_27/78_remainders/matf78-2026_27-78_remainders-class1.pdf' | relative_url }}) |
-| 2026-11-20 | **7.4.B.** Dalāmība un atlikumi: Dalāmības pazīmes un neiespējamība [2.materiāls (pdf)]({{ '/matf78/26_27/78_remainders/matf78-2026_27-78_remainders-class2.pdf' | relative_url }}) |
+| 2026-11-13 | **Skolas olimpiādes atkārtojums.** 6.novembrī rakstītie [uzdevumi (pdf)]({{ '/26_27_skolas_olimpiade/26_27_skolas_olimpiade-uzdevumi.pdf' | relative_url }}), [atrisinājumi (pdf)]({{ '/26_27_skolas_olimpiade/26_27_skolas_olimpiade-atrisinajumi.pdf' | relative_url }}) |
+| 2026-11-20 | **AMO gatavošanās.C.** Svēršanas uzdevumi [Dažādi uzdevumi (pdf)]({{ '/matf78/26_27/78AMO_PREPARATION/78_weighing_problems/matf78-2026_27-78AMO_PREPARATION-78_weighing_problems-problems.pdf' | relative_url }}) |
 | - | *AMO, 22.novembrī* |
-| 2026-11-27 | **AMO analīze** |
-| 2026-12-04 | Kopsavilkums tematiem 1.-4., individuāls tests |
+| **7.4. temats** | [Dalāmība un atlikumi: Darbības ar dažādu krāsu skaitļiem]({{ '/matf78/26_27/78_remainders/' | relative_url }}) |
+| 2026-11-27 | **7.4.A.** Dalāmība un atlikumi: Atlikumu klases un periodi [1.materiāls (pdf)]({{ '/matf78/26_27/78_remainders/matf78-2026_27-78_remainders-class1.pdf' | relative_url }}) |
+| 2026-12-04 | **7.4.B.** Dalāmība un atlikumi: Dalāmības pazīmes un neiespējamība [2.materiāls (pdf)]({{ '/matf78/26_27/78_remainders/matf78-2026_27-78_remainders-class2.pdf' | relative_url }}) |
 | 2026-12-11 | **AMO analīze** |
 | - | *Ziemas brīvdienas* |
 | **7.5. temats** | Spēles: Stratēģijas ar simetriju vai pāra atrašanu |

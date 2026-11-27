@@ -27,6 +27,21 @@ negatīvu: $19 \equiv 2 \pmod{17}$, $8 \equiv -1 \pmod 9$.
 $3 \not\equiv 8$. Samazināt kāpinātāju pēc tā paša moduļa:
 $2^{12} \not\equiv 2^{2} \pmod{10}$.
 
+**Kāpinātāju samazina pēc *cita* moduļa — pēc perioda garuma.** Pēc
+moduļa $7$, piemēram, $3^1, 3^2, \ldots, 3^6 \equiv 3, 2, 6, 4, 5, 1$. Tā kā
+$3^6 \equiv 1 \pmod 7$, tad $3^{n+6} = 3^n \cdot 3^6 \equiv 3^n$ — pakāpes
+atkārtojas ik pēc $6$. Tātad pēc moduļa $7$ kāpinātāju drīkst samazināt
+pēc moduļa $6$:
+$3^{100} \equiv 3^{4} = 81 \equiv 4 \pmod 7$, jo $100 = 6 \cdot 16 + 4$.
+Tas pats notiek ar jebkuru $a$, kas nedalās ar $7$, jo vienmēr
+$a^6 \equiv 1 \pmod 7$. Vispārīgi:
+
+> **Mazā Fermā teorēma.** Ja $p$ ir pirmskaitlis un $a$ nedalās ar $p$, tad
+> $a^{p-1} \equiv 1 \pmod p$.
+
+Tāpēc pēc pirmskaitļa moduļa $p$ kāpinātāju drīkst samazināt pēc moduļa
+$p - 1$. (Dažreiz periods ir vēl īsāks: $2^3 \equiv 1 \pmod 7$.)
+
 **Periodi.** Ja nākamais loceklis (pakāpe, virknes loceklis) ir atkarīgs
 tikai no iepriekšējā atlikuma, tad, līdzko atlikums atkārtojas, atkārtojas
 viss turpinājums. $N$-tajam loceklim izmanto $N$ atlikumu pēc perioda
@@ -99,7 +114,27 @@ b = 76: a = 57. Atbilde: 5776.
 -->
 
 
-## 3.uzdevums (LV.VOL.2011.10.4)
+## 3.uzdevums (LV.NOL.2006.9.4)
+
+Kuri naturālie skaitļi $x$ apmierina vienlaicīgi visas sekojošās prasības:
+
+* $x \leq 2006$,
+* $x$ dalās ar $5$,
+* $x+1$ dalās ar $7$,
+* $x+2$ dalās ar $9$,
+* $x+3$ dalās ar $11$?
+
+<!--
+Visas četras prasības pārraksta vienādi: 2x − 5 ≡ 0 (mod 5),
+2(x+1) − 7 ≡ 0 (mod 7), 2(x+2) − 9 ≡ 0 (mod 9), 2(x+3) − 11 ≡ 0 (mod 11).
+5, 7, 9, 11 pa pāriem savstarpēji pirmi ⇒ 2x − 5 dalās ar 3465.
+3 ≤ 2x − 5 ≤ 4007 ⇒ 2x − 5 = 3465 ⇒ x = 1735 (vienīgais).
+Ideja: atrast vienu izteiksmi, kas ≡ 0 pēc visiem moduļiem (Ķīnas
+atlikumu teorēmas vienkāršākais gadījums).
+-->
+
+
+## 4.uzdevums (LV.VOL.2011.10.4)
 
 Dots polinoms $f(x)$ ar veseliem koeficientiem. Vai iespējams, ka
 $f(2011)=100$, bet $f(11)=1000$?
@@ -111,7 +146,7 @@ jo 900 nedalās ar 2000. Nē.
 -->
 
 
-## 4.uzdevums (LV.NOL.2022.9.4)
+## 5.uzdevums (LV.NOL.2022.9.4)
 
 Pierādīt, ka katru $11$ pēc kārtas sekojošu naturālu skaitļu reizinājums
 dalās ar $12^{4}$.
@@ -123,7 +158,19 @@ ar 9 ⇒ 3^4. 2^8 un 3^4 savstarpēji pirmi.
 -->
 
 
-## 5.uzdevums (LV.NOL.2011.11.4)
+## 6.uzdevums (LV.SOL.2013.11.3)
+
+Pierādīt, ka ir bezgalīgi daudz tādu naturālu skaitļu $k$, ka $11k-2$ ir
+skaitļa $3$ pakāpe.
+
+<!--
+Jāpierāda, ka bezgalīgi daudziem m ir 3^m ≡ −2 ≡ 9 (mod 11).
+3^m mod 11: 3, 9, 5, 4, 1, 3, ... — periods 5 (3^5 ≡ 1).
+3^m ≡ 9 ⇔ m ≡ 2 (mod 5): m = 2, 7, 12, ... ⇒ k = (3^m + 2)/11 (k = 1, 199, ...).
+-->
+
+
+## 7.uzdevums (LV.NOL.2011.11.4)
 
 Zināms, ka $a$ un $b$ ir naturāli skaitļi, pie tam $a^{b}+1$ dalās ar
 $21$. Kāda ir mazākā iespējamā summas $a+b$ vērtība?
@@ -136,7 +183,7 @@ Kombinācija: kongruences pēc diviem moduļiem + pārlase.
 -->
 
 
-## 6.uzdevums (LV.AMO.2009.11.3)
+## 8.uzdevums (LV.AMO.2009.11.3)
 
 Dots, ka $a$ un $b$ - naturāli skaitļi un skaitļa $S=a^{2}+ab+b^{2}$
 pēdējais cipars ir $0$. Kāds ir skaitļa $S$ priekšpēdējais cipars?

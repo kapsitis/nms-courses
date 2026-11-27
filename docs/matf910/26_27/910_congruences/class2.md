@@ -105,7 +105,21 @@ y^2 ≡ −1 ≡ 3 (mod 4) — neiespējami. Nē.
 -->
 
 
-## 4.uzdevums (LV.AMO.2023.11.5)
+## 4.uzdevums (LV.NOL.2016.11.2)
+
+Pierādīt, ka starp jebkuriem pieciem naturālu skaitļu kvadrātiem var atrast
+divus tādus, ka to summa vai starpība dalās ar $13$.
+
+<!--
+Kvadrāti pēc mod 13 dod 0, 1, 3, 4, 9, 10, 12. Kastes:
+{0}, {1, 12}, {3, 10}, {4, 9} — katrā kastē divi atlikumi ir vienādi vai
+pretēji (summa ≡ 0). Pieci kvadrāti, četras kastes ⇒ divi vienā kastē ⇒
+to starpība vai summa dalās ar 13.
+Salīdzini ar LV.NOL.2016.10.2 (trīs kvadrāti, modulis 5).
+-->
+
+
+## 5.uzdevums (LV.AMO.2023.11.5)
 
 Atrisināt veselos skaitļos vienādojumu $17a^2 - 7b^2 + c^2 = 2023$.
 
@@ -115,7 +129,7 @@ kvadrātu (0, 1, 4) summa nekad nedod 7. Atrisinājumu nav.
 -->
 
 
-## 5.uzdevums (LV.NOL.2010.10.4)
+## 6.uzdevums (LV.NOL.2010.10.4)
 
 Atrisināt naturālos skaitļos vienādojumu $x^{3}=y!+2$.
 
@@ -126,7 +140,22 @@ Kombinācija: neiespējamība lieliem y + pārlase mazajiem.
 -->
 
 
-## 6.uzdevums (LV.VOL.2011.11.3)
+## 7.uzdevums (LV.VOL.2004.11.2)
+
+Kādiem pirmskaitļiem $a$ un $b$ skaitlis $a^{2}+3ab+b^{2}$ ir naturāla
+skaitļa kvadrāts?
+
+<!--
+Atbilde: {a, b} = {3, 7} (9 + 63 + 49 = 121 = 11^2).
+Ja ne a, ne b nedalās ar 3, tad a^2 ≡ b^2 ≡ 1, 3ab ≡ 0 ⇒ izteiksme ≡ 2
+(mod 3) — nav kvadrāts. Tātad viens no tiem ir 3, piem. a = 3:
+b^2 + 9b + 9 = n^2 ⇒ (2b + 9)^2 − 45 = (2n)^2 ⇒ (2b + 9 − 2n)(2b + 9 + 2n) = 45.
+Pārlase: 1·45 ⇒ b = 7; 3·15 ⇒ b = 0; 5·9 ⇒ b < 0.
+Kombinācija: kvadrāti pēc mod 3 + sadalīšana reizinātājos (8. temats).
+-->
+
+
+## 8.uzdevums (LV.VOL.2011.11.3)
 
 Atrast visus pirmskaitļus $p$, kuriem skaitlis $p^{p^{2}-5}+2$ arī ir
 pirmskaitlis.

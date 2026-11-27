@@ -85,7 +85,20 @@ Atbilde: 8992998. Pēdējais (= pirmais) cipars pāra, lielākais 8; tad
 -->
 
 
-## 2.uzdevums (LV.AMO.2022B.8.1)
+## 2.uzdevums (LV.AMO.2016.7.2)
+
+Karlsons sev pusdienām nopirka $8$ pīrādziņus un $15$ magoņmaizītes, bet
+Brālītis -- vienu pīrādziņu un vienu magoņmaizīti. Karlsons par savām
+pusdienām samaksāja tieši divus eiro (katra maizīte un pīrādziņš maksā veselu
+skaitu centu). Cik samaksāja Brālītis?
+
+<!--
+8p + 15m = 200 ⇒ 15m = 200 − 8p dalās ar 8; LKD(15, 8) = 1 ⇒ m dalās ar 8.
+15m < 200 ⇒ m = 8, p = 10. Brālītis samaksāja 18 centus.
+-->
+
+
+## 3.uzdevums (LV.AMO.2022B.8.1)
 
 Uz tāfeles bija uzrakstīts šāds teksts: $N597M$. Katrs no burtiem $N$ un $M$
 jāaizstāj ar vienu ciparu (tie var būt arī vienādi) tā, lai iegūtais
@@ -98,7 +111,7 @@ Atbilde: 6 veidos.
 -->
 
 
-## 3.uzdevums (LV.NOL.2019.8.5)
+## 4.uzdevums (LV.NOL.2019.8.5)
 
 Izmantojot divus atšķirīgus nenulles ciparus $x$ un $y$, ir izveidoti divi
 trīsciparu skaitļi $\overline{xyx}$ un $\overline{yxy}$. Zināms, ka
@@ -112,7 +125,18 @@ yxy ∈ {828, 636, 252, 696}.
 -->
 
 
-## 4.uzdevums (LV.AMO.2005.9.1)
+## 5.uzdevums (LV.AMO.2016.8.2)
+
+Vai var atrast tādus veselus skaitļus $a$ un $b$, ka $ab(a+43b)=434343$?
+
+<!--
+Nē. Labā puse ir nepāra ⇒ a un b abi nepāra (citādi ab pāra). Bet tad
+a + 43b ir divu nepāra skaitļu summa — pāra ⇒ kreisā puse pāra. Pretruna.
+Atlikumu pārlase pēc moduļa 2 (visi četri gadījumi).
+-->
+
+
+## 6.uzdevums (LV.AMO.2005.9.1)
 
 Atrast mazāko naturālo skaitli, kas dalās ar $225$ un kura decimālajā
 pierakstā neizmanto nevienu no cipariem $3;\ 4;\ 5;\ 6;\ 7;\ 8;\ 9$.
@@ -124,7 +148,7 @@ ciparu: 1 + 2 + 2 + 2 + 2. Atbilde: 1222200.
 -->
 
 
-## 5.uzdevums (LV.AMO.2011.8.4)
+## 7.uzdevums (LV.AMO.2011.8.4)
 
 Leonards izvēlējās patvaļīgu trīsciparu skaitli, pareizināja to ar $2$ un
 tam galā pierakstīja sākotnējo skaitli. Vai viņa jauniegūtais skaitlis
@@ -138,7 +162,7 @@ pirmreizinātājos + pretpiemērs.
 -->
 
 
-## 6.uzdevums (LV.NOL.2018.8.4)
+## 8.uzdevums (LV.NOL.2018.8.4)
 
 No cipariem $1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8,\ 9$, katru izmantojot vienu
 reizi, izveidoti trīs trīsciparu skaitļi. Ar kādu lielāko nuļļu skaitu var

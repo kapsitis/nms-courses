@@ -24,14 +24,15 @@ Pavasara semestrī datumi var mainīties, ja pulciņi vairs nav piektdienā.
 | **AMO gatavošanās** | **AMO gatavošanās** [Svēršanas uzdevumi]({{'/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/' | relative_url }}) |
 | 2026-10-30 | **AMO gatavošanās.A.** Svēršanas uzdevumi [1.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class1.pdf' | relative_url }}) |
 | 2026-11-06 | **AMO gatavošanās.B.** Svēršanas uzdevumi [2.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class2.pdf' | relative_url }}) |
-| **9.3. temats** | [Dalāmība, atlikumi un kongruences: Skaitļi pa atlikumu klasēm]({{ '/matf910/26_27/910_congruences/' | relative_url }}) |
-| 2026-11-13 | **9.3.A.** Kongruences: Periodi un dalāmība visiem n [1.materiāls (pdf)]({{ '/matf910/26_27/910_congruences/matf910-2026_27-910_congruences-class1.pdf' | relative_url }}) |
-| 2026-11-20 | **9.3.B.** Kongruences: Neiespējamība pēc moduļa [2.materiāls (pdf)]({{ '/matf910/26_27/910_congruences/matf910-2026_27-910_congruences-class2.pdf' | relative_url }}) |
+| 2026-11-13 | **Skolas olimpiādes atkārtojums.** 6.novembrī rakstītie [uzdevumi (pdf)]({{ '/26_27_skolas_olimpiade/26_27_skolas_olimpiade-uzdevumi.pdf' | relative_url }}), [atrisinājumi (pdf)]({{ '/26_27_skolas_olimpiade/26_27_skolas_olimpiade-atrisinajumi.pdf' | relative_url }}) |
+| 2026-11-20 | **AMO gatavošanās.C.** Svēršanas uzdevumi (atkārtojums) [1.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class1.pdf' | relative_url }}), [2.materiāls (pdf)]({{ '/matf910/26_27/910AMO_PREPARATION/910_weighing_problems/matf910-2026_27-910AMO_PREPARATION-910_weighing_problems-class2.pdf' | relative_url }}) |
 | - | *AMO, 22.novembrī* |
+| **9.3. temats** | [Dalāmība, atlikumi un kongruences: Skaitļi pa atlikumu klasēm]({{ '/matf910/26_27/910_congruences/' | relative_url }}) |
+| 2026-11-27 | **9.3.A.** Kongruences: Periodi un dalāmība visiem n [1.materiāls (pdf)]({{ '/matf910/26_27/910_congruences/matf910-2026_27-910_congruences-class1.pdf' | relative_url }}) |
+| 2026-12-04 | **9.3.B.** Kongruences: Neiespējamība pēc moduļa [2.materiāls (pdf)]({{ '/matf910/26_27/910_congruences/matf910-2026_27-910_congruences-class2.pdf' | relative_url }}) |
 | **9.4. temats** | Trijstūru līdzība un Pitagora teorēma |
-| 2026-11-27 | **9.4.A.** Trijstūru līdzība un Pitagora teorēma |
-| 2026-12-04 | **9.4.B.** Trijstūru līdzība un Pitagora teorēma |
-| 2026-12-11 | Kopsavilkums tematiem 1.-4., individuāls tests |
+| 2026-12-11 | **9.4.A.** Trijstūru līdzība un Pitagora teorēma |
+| 2026-12-18 | **9.4.B.** Trijstūru līdzība un Pitagora teorēma |
 | - | *Ziemas brīvdienas* |
 | **9.5. temats** | Invarianti, monovarianti un spēles |
 | 2027-01-08 | **9.5.A.** Invarianti, monovarianti un spēles |
