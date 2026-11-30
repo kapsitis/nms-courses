@@ -162,6 +162,9 @@ dalītāju pārlasi, konstrukcijas vai invarianti.
 
 ## Atlasītie uzdevumu ID
 
+Visu 22 grupas `Mod` uzdevumu [Lean 4 formulējumi un pierādījumi](../../../proofs/910_congruences/)
+atrodami failos ar attiecīgā uzdevuma ID. Sk. [Lean uzstādīšanu un pierādījumu pārbaudi](../../../proofs/README.md).
+
 $99$ uzdevumi no vaicājuma un $5$ no teksta meklēšanas. Uzdevums ar vairākām
 saimēm ierakstīts pirmajā no secības `Mod` → `Period` → `Coprime` → `Text`;
 katrā grupā sakārtoti pēc klases.
@@ -196,6 +199,8 @@ katrā grupā sakārtoti pēc klases.
 
 **Pakāpju un virkņu periodiskums (`Period`)** (10 uzd.)
 
+[Lean 4 formulējumi un pierādījumi visiem 10 uzdevumiem](../../../proofs/910_periodicity/).
+
 * LV.AMO.2016.9.4
 * LV.NOL.2004.9.2
 * LV.NOL.2005.9.2
@@ -208,6 +213,8 @@ katrā grupā sakārtoti pēc klases.
 * LV.VOL.2019.10.3
 
 **Savstarpēji pirmi reizinātāji (`Coprime`)** (8 uzd.)
+
+[Lean 4 formulējumi un pierādījumi visiem 8 uzdevumiem](../../../proofs/910_coprime/).
 
 * LV.AMO.2005.9.1
 * LV.AMO.2015.9.3

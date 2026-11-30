@@ -1,0 +1,48 @@
+PREFIX e: <http://www.dudajevagatve.lv/eliozo#>
+
+SELECT ?problemID
+       (MAX(IF(?source = "P", 1, 0)) AS ?nosacijums)
+       (MAX(IF(?source = "S", 1, 0)) AS ?atrisinajums)
+WHERE {
+  ?p a e:Problem ; e:problemID ?problemID .
+  { ?p e:problemText ?literal . BIND("P" AS ?source) }
+  UNION
+  { ?p e:problemSolution/e:solutionText ?literal . BIND("S" AS ?source) }
+  BIND(LCASE(STR(?literal)) AS ?text)
+
+  # Pazīmes, ko saglabājam arī tad, ja tekstā figurē konkrēta saime.
+  BIND(REGEX(?text, CONCAT(
+    "funkcionāl\\w*\\s*vienādojum|functional equation|",
+    "(atrast|atrodi|noteikt|nosaki) visas (šādas |tādas )?funkcijas|find all functions|",
+    "\\b(injek|bijek|sirjek|surjek|injecti|bijecti|surjecti)|",
+    "savstarpēji viennozīmīg\\w* (atbilstīb|attēlojum)|",
+    "(periodisk|monoton|pāra|nepāra)\\w* funkcij|",
+    "(periodic|monotone|monotonic|odd|even) functions?\\b|",
+    "\\b[fg]\\s*(\\\\left\\s*)?\\(\\s*[fg]\\s*(\\\\left\\s*)?\\("
+  )) AS ?strong)
+
+  # Viena burta funkcijas izsaukums, arī TeX pierakstā f\left(x\right).
+  BIND(REGEX(?text, CONCAT(
+    "funkcij|\\bfunctions?\\b|attēlojum|\\bmappings?\\b|",
+    "definīcijas (apgabal|kop)|vērtību (apgabal|kop)|monotonitāt|monotonicity|",
+    "one.to.one correspondence"
+  )) || REGEX(STR(?literal), CONCAT(
+    "\\b[fgh](\\s*\\\\left\\s*)?\\(|",
+    "\\b[a-zA-Z]\\s*:[^$\\n]{1,60}(\\\\to\\b|\\\\rightarrow|→)"
+  )) AS ?general)
+
+  # Nosauktas saimes, kā arī bieži sastopamas formulas bez saimes nosaukuma.
+  BIND(CONCAT(
+    "lineār|kvadrāt(funkc|trinom)|kvadrātisk|parabol|polinom|daudzlocekl|",
+    "trigonometr|sinus|kosinus|tangens|logaritm|eksponent|",
+    "pakāp(es|ju) funkc|pakāpesfunkc|linear|quadratic|polynomial|exponential|logarithm|power function|",
+    "\\\\(sin|cos|tan|cot|log|ln)\\b|",
+    "[2-9]\\s*\\^\\s*\\{?x\\b|",
+    "(y|[fg]\\s*\\([xt]\\))\\s*=\\s*[+−-]?\\s*([0-9]+|[a-m])?\\s*[xt]\\s*(\\^\\s*\\{?2|[+−-]\\s*([0-9]+|[a-m])\\b)"
+  ) AS ?family)
+  FILTER(?strong || (?general && !REGEX(?text, ?family) &&
+    NOT EXISTS { ?p e:problemText ?statement .
+                 FILTER(REGEX(LCASE(STR(?statement)), ?family)) }))
+}
+GROUP BY ?problemID
+ORDER BY ?problemID
