@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "9.3.temats: Dalāmība, atlikumi un kongruences: Skaitļi pa atlikumu klasēm"
-permalink: /matf910/26_27/910_congruences/
+permalink: /matf910/26_27/910_functions/
 ---
 # Novada olimpiādes gatavošanās. Par funkcijām
 
