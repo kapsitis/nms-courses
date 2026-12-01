@@ -1,0 +1,114 @@
+PREFIX e: <http://www.dudajevagatve.lv/eliozo#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# Funkciju uzdevumu sadalījums apakštēmās pēc metadatiem (bez atslēgvārdiem).
+# Paredzēts lietot pēc tam, kad uzdevumiem piešķirti README.md sadaļā
+# "Ieteikumi metadatu marķēšanai" aprakstītie temati (topic), metodes (method)
+# un nozares (subdomain), un ielādēta atjaunotā skos-topics.ttl.
+#
+# Katra noteikuma rinda: kārtas numurs, grupa, apakštēma, temats ?t1
+# (der arī jebkurš tā pēctecis skos:broader* kokā), obligātā metožu grupa ?m,
+# izslēgtais temats ?xt un izslēgtā metožu grupa ?xm. UNDEF nozīmē "nav".
+# Vairākas rindas ar vienu apakštēmu ir alternatīvas (loģisks VAI).
+# Uzdevums, kam der vairāki noteikumi, parādās katrā no tiem.
+
+SELECT DISTINCT ?section ?subsection ?problemID
+WHERE {
+  {
+    VALUES (?ord ?section ?subsection ?t1 ?m ?xt ?xm) {
+      (110 "A. Funkcijas jēdziens un vienkāršas īpašības" "A1. Funkcijas jēdziens un grafiku lasīšana" e:FunctionConceptAndGraph UNDEF UNDEF UNDEF)
+      (120 "A. Funkcijas jēdziens un vienkāršas īpašības" "A2. Funkcijas galīgās kopās" e:FunctionsOnFiniteSets UNDEF UNDEF UNDEF)
+      (130 "A. Funkcijas jēdziens un vienkāršas īpašības" "A3. Modulis un pa daļām lineāras funkcijas" e:PiecewiseLinearFunctions UNDEF UNDEF UNDEF)
+      (140 "A. Funkcijas jēdziens un vienkāršas īpašības" "A4. Vērtību kopa un ekstrēmi bez atvasinājuma" e:FunctionDomainAndRange UNDEF UNDEF UNDEF)
+
+      (210 "B. Funkciju īpašības vienādojumos un novērtējumos" "B1. Monotonitāte" e:MonotoneFunctions UNDEF UNDEF UNDEF)
+      (210 "B. Funkciju īpašības vienādojumos un novērtējumos" "B1. Monotonitāte" e:EquationsAndMonotonicity UNDEF UNDEF UNDEF)
+      (220 "B. Funkciju īpašības vienādojumos un novērtējumos" "B2. Grafiki sakņu skaita noteikšanai" e:EquationsAndFunctionPlots UNDEF UNDEF UNDEF)
+      (220 "B. Funkciju īpašības vienādojumos un novērtējumos" "B2. Grafiki sakņu skaita noteikšanai" e:ConvexFunctions UNDEF UNDEF UNDEF)
+      (230 "B. Funkciju īpašības vienādojumos un novērtējumos" "B3. Nepārtrauktība un starpvērtību teorēma" e:UsingContinuity UNDEF UNDEF UNDEF)
+      (230 "B. Funkciju īpašības vienādojumos un novērtējumos" "B3. Nepārtrauktība un starpvērtību teorēma" e:EquationsAndContinuity UNDEF UNDEF UNDEF)
+      (240 "B. Funkciju īpašības vienādojumos un novērtējumos" "B4. Pāra, nepāra un periodiskas funkcijas" e:FunctionSymmetryAndPeriodicity UNDEF UNDEF UNDEF)
+
+      (310 "C. Matemātiskās analīzes elementi" "C1. Atvasinājums: formulas un aprēķini" e:DerivativeComputation UNDEF UNDEF UNDEF)
+      (320 "C. Matemātiskās analīzes elementi" "C2. Diferencējamība, atvasinājuma un integrāļa lietojumi" e:Differentiability UNDEF UNDEF UNDEF)
+      (320 "C. Matemātiskās analīzes elementi" "C2. Diferencējamība, atvasinājuma un integrāļa lietojumi" e:DerivativeApplications UNDEF UNDEF UNDEF)
+      (320 "C. Matemātiskās analīzes elementi" "C2. Diferencējamība, atvasinājuma un integrāļa lietojumi" e:UsingIntegrals UNDEF UNDEF UNDEF)
+      (320 "C. Matemātiskās analīzes elementi" "C2. Diferencējamība, atvasinājuma un integrāļa lietojumi" e:EquationsAndIntegrals UNDEF UNDEF UNDEF)
+      (320 "C. Matemātiskās analīzes elementi" "C2. Diferencējamība, atvasinājuma un integrāļa lietojumi" e:InequalitiesAndIntegrals UNDEF UNDEF UNDEF)
+
+      (410 "D. Kompozīcija un iterācijas" "D1. Kompozīcija un nekustīgie punkti" e:FixedPoints UNDEF UNDEF UNDEF)
+      (410 "D. Kompozīcija un iterācijas" "D1. Kompozīcija un nekustīgie punkti" e:CompositionAndIteration UNDEF e:OrbitsAndCycles UNDEF)
+      (420 "D. Kompozīcija un iterācijas" "D2. Orbītas un cikli" e:OrbitsAndCycles UNDEF UNDEF UNDEF)
+      (420 "D. Kompozīcija un iterācijas" "D2. Orbītas un cikli" e:FEIterationAndOrbits UNDEF UNDEF UNDEF)
+
+      (510 "E. Funkcionālvienādojumi" "E1. Ievietošana un sistēmas" e:CreatingEquationSystems UNDEF UNDEF "nonexistence")
+      (520 "E. Funkcionālvienādojumi" "E2. Neeksistences pierādījumi" e:FunctionalEquations "nonexistence" UNDEF UNDEF)
+      (530 "E. Funkcionālvienādojumi" "E3. Klasiskie funkcionālvienādojumi" e:FEStandardEquations UNDEF e:MultiplicativeFunctionsFE UNDEF)
+      (540 "E. Funkcionālvienādojumi" "E4. Nepārtrauktība un monotonitāte funkcionālvienādojumos" e:FERegularityConditions UNDEF UNDEF UNDEF)
+      (550 "E. Funkcionālvienādojumi" "E5. Injektivitāte un sirjektivitāte" e:FEInjectivitySurjectivity UNDEF UNDEF UNDEF)
+      (560 "E. Funkcionālvienādojumi" "E6. Novērtējumi un rekurences veselos skaitļos" e:InequalitiesForFunctionalEquations UNDEF UNDEF UNDEF)
+      (560 "E. Funkcionālvienādojumi" "E6. Novērtējumi un rekurences veselos skaitļos" e:FEInductionAndRecurrences UNDEF UNDEF UNDEF)
+      (570 "E. Funkcionālvienādojumi" "E7. Multiplikatīvas funkcijas" e:MultiplicativeFunctionsFE UNDEF UNDEF UNDEF)
+
+      (610 "F. Funkcionālnevienādības" "F1. Subaditivitāte un augšējās robežas" e:SubadditiveConditions UNDEF UNDEF UNDEF)
+      (620 "F. Funkcionālnevienādības" "F2. Viduspunkta un izliektības nosacījumi" e:MidpointConvexityConditions UNDEF UNDEF UNDEF)
+      (630 "F. Funkcionālnevienādības" "F3. Attālumu nosacījumi" e:DistanceConditions UNDEF UNDEF UNDEF)
+
+      (710 "G. Funkcija kā palīglīdzeklis" "G1. Skaitīšanas funkcija un rekurence" e:MethodOfRecurrentRelations "auxiliary" UNDEF UNDEF)
+      (710 "G. Funkcija kā palīglīdzeklis" "G1. Skaitīšanas funkcija un rekurence" e:DefiningRecurrentSequences "auxiliary" UNDEF UNDEF)
+      (720 "G. Funkcija kā palīglīdzeklis" "G2. Aritmētiskas funkcijas" e:ArithmeticFunctions UNDEF UNDEF UNDEF)
+    }
+    ?p a e:Problem ;
+       e:problemID ?problemID ;
+       e:topic/skos:broader* ?t1 .
+    FILTER(!BOUND(?xt) || NOT EXISTS { ?p e:topic/skos:broader* ?xt })
+    # Metožu grupas: v1 nosaukumi (pašreizējā problembase) un skos-methods_v2 nosaukumi.
+    FILTER(!BOUND(?m) || EXISTS {
+      ?p e:method ?pm .
+      VALUES (?mg ?pm) {
+        ("nonexistence" e:MTH_ProofOfNonexistence) ("nonexistence" e:MTH_ContradictionNonexistence)
+        ("auxiliary" e:MTH_AugmentationWithNewElements) ("auxiliary" e:MTH_AuxiliaryElement)
+      }
+      FILTER(?mg = ?m)
+    })
+    FILTER(!BOUND(?xm) || NOT EXISTS {
+      ?p e:method ?pxm .
+      VALUES (?xmg ?pxm) {
+        ("nonexistence" e:MTH_ProofOfNonexistence) ("nonexistence" e:MTH_ContradictionNonexistence)
+      }
+      FILTER(?xmg = ?xm)
+    })
+  }
+  UNION
+  {
+    # Funkciju temats ir piešķirts, bet neatbilst nevienai apakštēmai
+    # (piemēram, tikai grupējošā virsotne FunctionalEquations vai FEModelsAndCounterexamples).
+    BIND(900 AS ?ord)
+    BIND("Z. Citi funkciju uzdevumi" AS ?section)
+    BIND("Z1. Temats ārpus apakštēmu noteikumiem" AS ?subsection)
+    VALUES ?root { e:FunctionProperties e:FunctionalEquations e:Derivatives e:ConvexFunctions e:ArithmeticFunctions }
+    ?p a e:Problem ;
+       e:problemID ?problemID ;
+       e:topic/skos:broader* ?root .
+    FILTER NOT EXISTS {
+      VALUES ?specific {
+        e:FunctionConceptAndGraph e:FunctionsOnFiniteSets e:PiecewiseLinearFunctions e:FunctionDomainAndRange
+        e:MonotoneFunctions e:EquationsAndMonotonicity e:EquationsAndFunctionPlots e:ConvexFunctions
+        e:UsingContinuity e:EquationsAndContinuity e:FunctionSymmetryAndPeriodicity
+        e:DerivativeComputation e:Differentiability e:DerivativeApplications e:UsingIntegrals
+        e:EquationsAndIntegrals e:InequalitiesAndIntegrals e:CompositionAndIteration e:FEIterationAndOrbits
+        e:CreatingEquationSystems e:FEStandardEquations e:FERegularityConditions e:FEInjectivitySurjectivity
+        e:InequalitiesForFunctionalEquations e:FEInductionAndRecurrences e:SubadditiveConditions
+        e:MidpointConvexityConditions e:DistanceConditions e:ArithmeticFunctions
+      }
+      ?p e:topic/skos:broader* ?specific .
+    }
+    FILTER NOT EXISTS {
+      # Šādi uzdevumi jau ir E2.
+      ?p e:topic/skos:broader* e:FunctionalEquations ;
+         e:method ?nm .
+      VALUES ?nm { e:MTH_ProofOfNonexistence e:MTH_ContradictionNonexistence }
+    }
+  }
+}
+ORDER BY ?ord ?problemID

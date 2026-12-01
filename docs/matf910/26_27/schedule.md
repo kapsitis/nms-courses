@@ -34,11 +34,12 @@ Pavasara semestrī datumi var mainīties, ja pulciņi vairs nav piektdienā.
 | 2026-12-11 | **9.4.A.** Trijstūru līdzība un Pitagora teorēma |
 | 2026-12-18 | **9.4.B.** Trijstūru līdzība un Pitagora teorēma |
 | - | *Ziemas brīvdienas* |
+| **AMO gatavošanās** | **NOL gatavošanās** [Funkciju uzdevumi]({{'/matf910/26_27/910_functions/' | relative_url }}) |
+| 2027-01-08 | **NOL gatavošanās.A.** Funkciju uzdevumi 1.materiāls (TBD) |
+| 2027-01-15 | **NOL gatavošanās.B**, Funkciju uzdevumi 2.materiāls (TBD) |
 | **9.5. temats** | Invarianti, monovarianti un spēles |
-| 2027-01-08 | **9.5.A.** Invarianti, monovarianti un spēles |
-| 2027-01-15 | **9.5.B.** Invarianti, monovarianti un spēles |
-| 2027-01-22 | **NOL gatavošanās**, novada olimpiādei līdzīgi uzdevumi |
-| 2027-01-29 | **NOL gatavošanās**, novada olimpiādei līdzīgi uzdevumi |
+| 2027-01-22 | **9.5.A.** Invarianti, monovarianti un spēles |
+| 2027-01-29 | **9.5.B.** Invarianti, monovarianti un spēles |
 | 2027-02-05 | **NOL analīze** |
 | **9.6. temats** | Dirihlē princips un ekstremālais elements |
 | 2027-02-12 | **9.6.A.** Dirihlē princips un ekstremālais elements |
