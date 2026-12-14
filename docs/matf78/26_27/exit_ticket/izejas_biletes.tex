@@ -1,0 +1,144 @@
+% =====================================================================
+%  Izejas biļetes (noslēguma lapiņas) — 4 A6 kartītes uz A4 lapas
+%  ĀVĢ 7.–8. klašu matemātikas fakultatīvs
+%
+%  Kompilēšana (divas reizes — vajadzīgs TikZ "remember picture"):
+%      xelatex izejas_biletes.tex
+%      xelatex izejas_biletes.tex
+%  vai vienkārši:  latexmk -xelatex izejas_biletes.tex
+%
+%  Rezultāts: 2 lapas (1. lpp. = priekšpuses, 2. lpp. = aizmugures).
+%  Drukāt divpusēji, A4 ainavas (landscape) orientācijā, 100 % mērogā
+%  (ne "Fit to page"!). Ja aizmugure sanāk otrādi, nomaini printera
+%  iestatījumu "flip on long edge" <-> "flip on short edge".
+%  Sagriešana: kaudzi griež divreiz — pa vertikālo un pa horizontālo
+%  pārtraukto līniju lapas vidū. Ārējās malas nav jāgriež.
+%
+%  Kartīte ir universāla (vienāda visām nodarbībām): konkrētās nedēļas
+%  izejas jautājums ir iedrukāts darba lapas beigās, nevis šeit.
+%  Visi elementi novietoti ar fiksētām koordinātām (mm), tāpēc saturs
+%  nevar "pārplūst" — ja maina tekstus, pārbaudi rezultātu vizuāli.
+% =====================================================================
+\documentclass{article}
+\usepackage[a4paper,landscape,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+
+\IfFontExistsTF{Calibri}
+  {\setmainfont{Calibri}}
+  {\setmainfont{TeX Gyre Heros}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ---------------------------------------------------------------------
+%  Konfigurācija
+% ---------------------------------------------------------------------
+\newcommand{\Kurss}{ĀVĢ matemātikas fakultatīvs}
+% Iekšējā atkāpe no kartītes malas (mm). 9 mm pārklāj printera
+% nedrukājamo malu (~4–5 mm) un divpusējās drukas nobīdi (~1–2 mm).
+\newcommand{\Pad}{9}
+\definecolor{linija}{gray}{0.55}   % rakstāmās līnijas
+\definecolor{vaja}{gray}{0.45}     % paskaidrojošais teksts
+\definecolor{griez}{gray}{0.60}    % griezuma līnijas
+
+% ---------------------------------------------------------------------
+%  Palīgkomandas (visas koordinātas mm, kartītes kreisais apakšējais
+%  stūris = (0,0); kartīte ir 148.5 x 105 mm)
+% ---------------------------------------------------------------------
+\newcommand{\CW}{148.5}  % kartītes platums
+\newcommand{\CH}{105}    % kartītes augstums
+
+% rakstāmā līnija no x1 līdz x2 augstumā y
+\newcommand{\wl}[3]{\draw[linija, line width=0.3pt] (#1,#3) -- (#2,#3);}
+% teksts, kura bāzes līnija ir augstumā y (anchor = base west)
+\newcommand{\txt}[3]{\node[anchor=base west, inner sep=0pt] at (#1,#2) {#3};}
+% neliels paskaidrojošs teksts
+\newcommand{\hint}[1]{{\normalfont\footnotesize\color{vaja}\itshape #1}}
+
+% --- PRIEKŠPUSE: nodarbības sākums (A sesija) ------------------------
+\newcommand{\Prieksspuse}{%
+  % galvene
+  \txt{\Pad}{93}{\large\bfseries Noslēguma lapiņa}
+  \txt{43}{93}{\small\color{vaja} A daļa}
+  \node[anchor=base east, inner sep=0pt] at (\CW-\Pad,93)
+       {\scriptsize\color{vaja}\Kurss};
+  \draw[vaja, line width=0.4pt] (\Pad,90.5) -- (\CW-\Pad,90.5);
+
+  % vārds, klase, datums (vienā rindā)
+  \txt{\Pad}{83}{\small Vārds, uzvārds}
+  \wl{34}{80}{82.5}
+  \txt{83}{83}{\small Klase}
+  \wl{93}{105}{82.5}
+  \txt{108}{83}{\small Datums}
+  \wl{122}{\CW-\Pad}{82.5}
+
+  % starta jautājumi — trīs lodziņi (augstāki, tuvāk galvenei)
+  \txt{\Pad}{75}{\small\bfseries Sākumjautājumi\quad\hint{(sk.\ darba lapas sākumā; ierakstīt īsas atbildes)}}
+  \foreach \i/\x in {1/\Pad, 2/52.5, 3/96} {%
+    \draw[linija, line width=0.4pt, rounded corners=1mm]
+         (\x,48) rectangle ++(43.5,23);
+    \node[anchor=north west, inner sep=0pt] at (\x+1.5,69.5)
+         {\scriptsize\bfseries\color{vaja} S\i};
+  }
+
+  % metodes atziņa — pabeidz teikumu (katrai daļai 2 rindas)
+  \txt{\Pad}{42}{\small\bfseries Nodarbības beigās\quad\hint{aizpildi teikumu par šodienas tematu:}}
+  \txt{\Pad}{35.5}{\small Ja uzdevumā}
+  \wl{30}{\CW-\Pad}{35}
+  \wl{\Pad}{\CW-\Pad}{28}
+  \txt{\Pad}{21.5}{\small tad var}
+  \wl{22}{\CW-\Pad}{21}
+  \wl{\Pad}{\CW-\Pad}{14}
+
+  % apakšējā piezīme
+  \node[anchor=base, inner sep=0pt] at (\CW/2,8.5)
+       {\hint{Kad aizej, atdod lapiņu pasniedzējam.}};
+}
+
+% --- AIZMUGURE: nodarbības beigas (B sesija) ------------------------
+\newcommand{\Aizmugure}{%
+  % galvene
+  \txt{\Pad}{93}{\large\bfseries Noslēguma lapiņa}
+  \txt{43}{93}{\small\color{vaja} B daļa}
+  \node[anchor=base east, inner sep=0pt] at (\CW-\Pad,93)
+       {\scriptsize\color{vaja}(Vajag parakstīties 1.~pusē.)};
+  \draw[vaja, line width=0.4pt] (\Pad,90.5) -- (\CW-\Pad,90.5);
+  % izejas jautājums
+  \txt{\Pad}{83}{\small\bfseries Mini-uzdevums\quad\hint{(darba lapas beigās): atbilde un pamatojums 1--2 teikumos}}
+  \foreach \y in {75,67,59,51} { \wl{\Pad}{\CW-\Pad}{\y} }
+  % pašnovērtējums
+  \txt{\Pad}{42}{\small\bfseries Līdzīgu uzdevumu es varu atrisināt\quad\hint{(atzīmē vienu)}}
+  \foreach \x/\t in {\Pad/patstāvīgi, 54/ar norādi/ieteikumu, 102/vēl ne} {%
+    \draw[linija, line width=0.5pt] (\x,33.2) rectangle ++(3.6,3.6);
+    \txt{\x+5.5}{33.6}{\small \t}
+  }
+  % kas nav skaidrs
+  \txt{\Pad}{25}{\small\bfseries Kas man nav saprotams?\quad\hint{(uzdevums+vieta; jēdziens; varbūt „viss saprotams”)}}
+  \wl{\Pad}{\CW-\Pad}{17}
+  \wl{\Pad}{\CW-\Pad}{9.5}
+}
+
+% --- lapa ar četrām kartītēm un griezuma līnijām --------------------
+\newcommand{\Lapa}[1]{%
+  \begin{tikzpicture}[remember picture, overlay, x=1mm, y=1mm]
+    \begin{scope}[shift={(current page.south west)}]
+      \foreach \dx/\dy in {0/0, \CW/0, 0/\CH, \CW/\CH} {%
+        \begin{scope}[shift={(\dx,\dy)}] #1 \end{scope}
+      }
+      % griezuma līnijas pa lapas vidu (malu līdz malai, lai kaudzē
+      % atzīmes redzamas uz augšējās lapas malām)
+      \draw[griez, line width=0.35pt, dash pattern=on 3mm off 2mm]
+           (\CW,0) -- (\CW,2*\CH);
+      \draw[griez, line width=0.35pt, dash pattern=on 3mm off 2mm]
+           (0,\CH) -- (2*\CW,\CH);
+    \end{scope}
+  \end{tikzpicture}%
+  \null\newpage
+}
+
+\begin{document}
+\Lapa{\Prieksspuse}
+\Lapa{\Aizmugure}
+\end{document}
