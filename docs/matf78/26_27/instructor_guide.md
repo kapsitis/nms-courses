@@ -179,7 +179,9 @@ Adaptācijai veicamās pārbaudes:
 * Visām nodarbībām vienādas noslēguma lapiņas A6 formātā (sk. attēlu).
 * Krīts vai marķieri divās krāsās: viena risinājumam, otra - risinājumu fāzēm un temeta kopsavilkumam.
 
-![](nosleguma_lapina.png){: width="611"}
+[Noslēguma lapiņa (pdf)]({{ '/matf78/26_27/exit_ticket/izejas_biletes.pdf' | relative_url }});
+[Noslēguma lapiņa (TeX)]({{ '/matf78/26_27/exit_ticket/izejas_biletes.tex' | relative_url }})
+
 
 
 **Secinājumi:**
