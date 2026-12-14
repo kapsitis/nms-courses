@@ -79,7 +79,7 @@ sākumu visi reizē nenāk.)
   - Sākumu (ap 3 minūtes) stāsta pasniedzējs - uzdevuma saprašana, izpēte un (vajadzības gadījumā) pārformlēšana. Pēc tam atzīmē *Jūsu solis šeit*.
   - Dalībnieku paveikto jāvar pārbaudīt vienā acu uzmetienā; tas ir skaitlis, pretpiemērs, gadījumu saraksts. Ja jāizdomā kaut kas būtiski atšķirīgs no 1.piemēra, tad 2.piemērs ir par grūtu. 
   - 2.piemēru var veikt pāros. Parasti 1. minūti katrs raksta pats savā kladē, tad strādā pārī (lai visu neizdarītu aktīvākais dalībnieks). Kāds no pāriem var stāstīt savu atslēgas soli pie tāfeles.
-  - Noslēgumu atkal stāsta pasniedzējs. Viņš arī mēģina rast atbildi uz jautājumu - *kas šajā piemērā bija tāpat kā 1.piemērā*, ko dalībnieki var ierakstīt noslēguma lapiņā (piemēram *"Ja uzdevumā …, tad var …"*).
+  - Noslēgumu atkal stāsta pasniedzējs. Viņš arī mēģina rast atbildi uz jautājumu - *kas šajā piemērā bija tāpat kā 1.piemērā*, ko dalībnieki var ierakstīt noslēguma lapiņā (piemēram *"Ja uzdevumā ..., tad var ..."*).
   - Pēc 3 minūšu domāšanas pasniedzējs var dot norādi (piemēram, "Ko 1.piemērā darījām šajā vietā?"), to var arī iedrukāt darba lapā.
   - Ja izrādās par grūtu, tad 2.piemēru izlaiž vai pasniedzējs to izstāsta 2 minūtēs - atslēgas soli izdara pats kā 1.piemērā.
   - **2.piemēra laika sadalījums:** Sākums: 3 min; katrs patstāvīgi: 1 min; pāros: 4 min; risinājuma parādīšana un pasniedzēja kopsavilkums: 3 min. No 12 min paliek 1 min.
@@ -141,19 +141,19 @@ Adaptācijai veicamās pārbaudes:
 1. **Starta jautājumi.** Darba lapā `class2.md` sākumjautājumu (S1) aizstāj ar to,
    kas A nodarbībā radīja grūtības. Ja noslēguma lapiņās (S1-S3, mini-uzdevumā) 
    ir tipiska kļūda vai pārpratums, piedāvā to kā jautājumu "Atrodi kļūdu šajā spriedumā: ...".
-2. **Kāpņu kalibrēšana.** Ja A nodarbībā tiešā lietojuma uzdevumus
-   atrisināja mazāk nekā puse — B lapā pievieno vēl vienu iesildes/tiešā
-   lietojuma uzdevumu un vienu kombināciju uzdevumu pārcel uz mājas
-   komplektu. Ja gandrīz visi tika galā — iesildi saīsini līdz vienam
-   uzdevumam.
-3. **Demonstrācijas dziļums.** Ja A nodarbības pauzes rādīja, ka metode
-   "aizgāja" — B nodarbības 1. piemēru vari vadīt kā pāra piemēru (mazāk
-   stāstīt). Ja ne — B nodarbībā demonstrē pilnā apjomā un 2. piemēru
-   pārcel uz kāpnēm.
-4. **Cilvēki.** No tabulas izraksti: (a) 1–2 kandidātus tāfelei B nodarbībā
-   (★ pie uzdevuma, kuru citiem būs vērts dzirdēt), (b) 2–3 dalībniekus,
-   pie kuriem apgaitā jāaiziet vispirms (🔴 vai ○○○ rindiņa), (c) kurš
-   A nodarbībā nebija — viņiem B starts un atgādne.
+2. **Kāpņu kalibrēšana.** Ja temata pirmajā nodarbībā iesildīšanās vai tiešā lietojuma uzdevumus
+   atrisināja mazāk nekā puse, otrās nodarbības darba lapā `class2.md` pievieno 
+   vēl kādu iesildīšanās vai tiešā lietojuma uzdevumu (bet tikpat daudz kombināciju uzdevumus pārceļ 
+   uz neobligātu mājas komplektu). Ja notiek otrādi (gandrīz visi izrēķina), tad 
+   nākamās nodarbības iesildīšanās ir tikai viens uzdevums. 
+3. **Demonstrācijas dziļums.** Ja pirmajā nodarbībā pauzes jautājumi parāda, 
+   ka tematu visi labi saprata, tad otrās nodarbības 1.piemēru vari vadīt kā pāra piemēru 
+   (līdzīgāku 2.piemēram - t.i. pasniedzējs mazāk stāsta). Ja tematu cilvēki saprot slikti, 
+   tad arī otrajā nodarbībā risinājumus abiem piemēriem raksta detalizēti (vai 2.piemēru
+   pārceļ uz uzdevumu kāpnēm). 
+4. **Cilvēki.** No apsekošanas tabulas var sameklēt 1–2 kandidātus, kuri otrajā nodarbībā
+   kaut ko varētu stāstīt pie tāfeles (ja ★ pie uzdevuma parāda, ka citiem vērts dzirdēt). 
+   Tāpat arī identificē tos, kuri vēl nesaprot vai nebija - pie tiem otrajā nodarbībā jāiet vispirms.
 
 *Piemērs (temats 7.4):* ja A nodarbībā (atlikumu klases un periodi) noslēguma lapiņās rakstīts, ka nav skaidrs, kāpēc pašus skaitļus drīkst aizstāt ar atlikumiem, tad nākamās nedēļas nodarbībā starta jautājums S1 ir tieši par to (piemēram, "Zināmi divu veselu skaitļu $m$ un $n$ atlikumi, dalot ar 4; kāds būs $m+n$ atlikums, dalot ar 4?"). Vai arī dala ar 3 un ciparu summas pazīmi izved ar šo pašu ideju.
 
